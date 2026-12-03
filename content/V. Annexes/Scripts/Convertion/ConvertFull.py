@@ -29,6 +29,14 @@ from urllib.parse import quote, unquote
 SOURCE = "V. Annexes/Pandoc/Full links.md"
 OUTPUT = "V. Annexes/Pandoc/Full.md"
 
+
+# Shorthand-to-Unicode replacement rules (one rule per line: original → replacement).
+REPLACEMENT_FILE = "V. Annexes/Scripts/text_replacement.md"
+
+# Characters that are allowed immediately before or after a replacement.
+# These mirror the boundaries used by the former Quartz conversion pipeline.
+BOUNDARY_CHARS = " ()\\.,;:\"[]/-'’\n*<>"
+
 ARTICLE_FOLDERS = ("A finir", "Articles", "Reviews")
 
 LINK_RE = re.compile(
@@ -44,6 +52,148 @@ BINARY_EXT = IMAGE_EXT | {
     ".pdf", ".mp3", ".mp4", ".ogg",
     ".wav", ".webm", ".excalidraw",
 }
+
+def load_replacement_rules(replacement_file: Path) -> list[tuple[str, str]]:
+    """
+    Read shorthand replacements from a Markdown file.
+
+    Expected format:
+        IFNb → IFN-β
+        TNFa → TNF-α
+
+    Blank lines and Markdown headings are ignored. Each rule is split at
+    the first arrow, allowing the replacement itself to contain an arrow.
+    """
+    if not replacement_file.is_file():
+        raise FileNotFoundError(
+            f"Text replacement dictionary not found: {replacement_file}"
+        )
+
+    rules: list[tuple[str, str]] = []
+
+    for line_number, raw_line in enumerate(
+        replacement_file.read_text(encoding="utf-8-sig").splitlines(), start=1
+    ):
+        line = raw_line.strip()
+
+        if not line or line.startswith("#") or "→" not in line:
+            continue
+
+        original, replacement = line.split("→", 1)
+        original = original.strip()
+        replacement = replacement.strip()
+
+        if not original:
+            print(
+                f"WARNING: Empty replacement source on line {line_number} "
+                f"of {replacement_file}"
+            )
+            continue
+
+        rules.append((original, replacement))
+
+    # Longer expressions must be tested first to avoid partial replacements.
+    rules.sort(key=lambda item: len(item[0]), reverse=True)
+    return rules
+
+
+def replace_text_syntax(text: str, replacement_file: Path) -> str:
+    """
+    Apply shorthand replacements while preserving:
+    - YAML frontmatter at the beginning of the document;
+    - fenced code blocks;
+    - inline code spans;
+    - Obsidian wikilinks ([[...]]).
+
+    Replacements are only made when the characters immediately before and
+    after the original expression are either at the start/end of the text
+    or belong to BOUNDARY_CHARS.
+    """
+    rules = load_replacement_rules(replacement_file)
+
+    if not rules:
+        print(f"No replacement rules found in: {replacement_file}")
+        return text
+
+    escaped_boundaries = re.escape(BOUNDARY_CHARS)
+    alternatives = "|".join(re.escape(original) for original, _ in rules)
+
+    replacement_lookup = dict(rules)
+    replacement_pattern = re.compile(
+        rf"(?<![^{escaped_boundaries}])"
+        rf"(?:{alternatives})"
+        rf"(?![^{escaped_boundaries}])"
+    )
+
+    # Keep inline code and Obsidian wikilinks untouched.
+    protected_inline = re.compile(r"(`+.*?`+|\[\[.*?\]\])")
+
+    total_replacements = 0
+
+    def replace_plain_text(segment: str) -> str:
+        nonlocal total_replacements
+
+        replaced, count = replacement_pattern.subn(
+            lambda match: replacement_lookup[match.group(0)],
+            segment,
+        )
+        total_replacements += count
+        return replaced
+
+    lines = text.splitlines(keepends=True)
+    output_lines: list[str] = []
+
+    # Preserve an initial YAML frontmatter block.
+    index = 0
+    if lines and re.match(r"^---[ \t]*(?:\r?\n)?$", lines[0]):
+        output_lines.append(lines[0])
+        index = 1
+
+        while index < len(lines):
+            output_lines.append(lines[index])
+            if re.match(r"^[ \t]*(?:---|\.\.\.)[ \t]*(?:\r?\n)?$", lines[index]):
+                index += 1
+                break
+            index += 1
+
+    in_fence = False
+    fence_character = None
+
+    for line in lines[index:]:
+        stripped = line.lstrip()
+        fence_match = re.match(r"^(`{3,}|~{3,})", stripped)
+
+        if fence_match:
+            marker = fence_match.group(1)
+            if not in_fence:
+                in_fence = True
+                fence_character = marker[0]
+            elif marker[0] == fence_character:
+                in_fence = False
+                fence_character = None
+
+            output_lines.append(line)
+            continue
+
+        if in_fence:
+            output_lines.append(line)
+            continue
+
+        # Split around inline code and [[wikilinks]], replacing only plain text.
+        parts = protected_inline.split(line)
+        for part_index, part in enumerate(parts):
+            if part_index % 2:
+                output_lines.append(part)
+            else:
+                output_lines.append(replace_plain_text(part))
+
+    result = "".join(output_lines)
+    print(
+        f"Applied {total_replacements} shorthand replacement(s) "
+        f"using {len(rules)} rule(s) from {replacement_file}"
+    )
+    return result
+
 
 
 def build_article_index(vault: Path) -> dict[str, str]:
@@ -588,6 +738,13 @@ def main() -> None:
 
     # Catch article citations in the top-level thesis notes that were expanded.
     merged = convert_article_links(merged, article_index)
+
+    # Convert shorthand syntax (e.g. IFNb -> IFN-β) before wikilinks become
+    # ordinary Markdown links. This keeps [[wikilinks]] protected.
+    merged = replace_text_syntax(
+        merged,
+        vault / REPLACEMENT_FILE,
+    )
 
     # Convert all remaining Obsidian links only after citation conversion.
     merged = convert_wikilinks(

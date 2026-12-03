@@ -11,4 +11,17 @@
 2.5 TRM Cancer → i.-introduction/2.5-trm-cancer
 2.6 TRM Maladies Auto-immunes → i.-introduction/2.6-trm-maladies-auto-immunes
 2.7 TRM Thérapies → i.-introduction/2.7-trm-thérapies
+Matériel et méthodes → ii.-matériel-et-méthodes/matériel-et-méthodes
+\1. Hétérogénéité des TIL TRM → iii.-résultats/1.-hétérongénéité-des-til-trm
+2. Génération in vitro de TRM-like → iii.-résultats/2.-génération-in-vitro-de-trm-like
+3. Impact clinique des TRM-like → iii.-résultats/3.-impact-clinique-des-trm-like
+4. Différences de fonctionnalité → iii.-résultats/4.-différences-de-fonctionnalité
+5. Différences d'épuisement → iii.-résultats/5.-différences-d'épuisement
+6. Différences de spécificité → iii.-résultats/6.-différences-de-spécificité
+7. Etude de la différenciation → iii.-résultats/7.-etude-de-la-différenciation
+8. Modulation de la différenciation → iii.-résultats/8.-modulation-de-la-différenciation
+9. Existence de précurseurs → iii.-résultats/9.-existence-de-précurseurs
+10. Trans-différenciation → iii.-résultats/10.-trans-différenciation
+11. Impact des TRM-like CD4+ → iii.-résultats/11.-impact-des-trm-like-CD4+
+Supplementary Data → iii.-résultats/supplementary-data
 

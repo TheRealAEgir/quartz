@@ -1,5 +1,6 @@
 pandoc -f markdown-yaml_metadata_block+implicit_figures+fenced_divs `
   -t docx+native_numbering `
+  -s `
   "V. Annexes/Pandoc/Full.md" `
   -o "V. Annexes/Pandoc/Full.docx" `
   --resource-path="." `
@@ -8,4 +9,7 @@ pandoc -f markdown-yaml_metadata_block+implicit_figures+fenced_divs `
   --citeproc `
   --csl="V. Annexes/Pandoc/Nature_Conversion.csl" `
   --lua-filter="V. Annexes/Pandoc/custom.lua" `
-  --metadata link-citations=true
+  --metadata link-citations=true `
+  --toc `
+  --toc-depth=5 `
+  --lof `

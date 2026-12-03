@@ -2,11 +2,11 @@
 
 ## 1. Mise en place d'une réponse immunitaire mémoire par l'organisme
 
-[[1.1 Réponse Mémoire]]
+[[1.1 Réponse Mémoire|1.1 Mise en place de la réponse mémoire par les lymphocytes T naïfs]]
 
-[[1.2 Lymphocytes Mémoires]]
+[[1.2 Lymphocytes Mémoires|1.2 Hétérogénéité des lymphocytes T mémoires]]
 
-[[1.3 Dysfonction]]
+[[1.3 Dysfonction|1.3 Voies alternatives de différenciation et dysfonction des lymphocytes T]]
 
 ## 2. Biologie des lymphocytes T résidents mémoires
 
@@ -40,9 +40,9 @@
 
 [[3. Impact clinique des TRM-like]]
 
-[[4. Différences d'épuisement]]
+[[4. Différences de fonctionnalité]]
 
-[[5. Différences de fonctionnalité]]
+[[5. Différences d'épuisement]]
 
 [[6. Différences de spécificité]]
 
@@ -63,9 +63,9 @@
 
 [[3. Hypothèses TRM-like]]
 
-[[4. Autres hypothèses, Limites et Conclusions]]
+[[4. Limites des travaux]]
 
-
+[[5. Conclusions]]
 # Annexes
 
 # Références
