@@ -18,6 +18,9 @@ Tnaives → T<sub>naïfs</sub>
 Tnaïves → T<sub>naïfs</sub>
 Tnaïfs → T<sub>naïfs</sub>
 Tnaifs → T<sub>naïfs</sub>
+Tex → T<sub>EX</sub>
+T<sub>ex</sub> → T<sub>EX</sub>
+TEX → T<sub>EX</sub>
 TEFF → T<sub>eff</sub>
 Teff → T<sub>eff</sub>
 Tmem → T<sub>mem</sub>

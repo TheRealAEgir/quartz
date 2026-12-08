@@ -2,10 +2,10 @@
 title: Caractérisation des sous-populations de lymphocytes T résidents mémoires dans les métastases hépatiques de cancer colorectaux
 ---
 Bienvenue sur la version numérique de cette thèse. Vous pouvez commencer la lecture tout de suite en cliquant sur l'un des liens ci-dessous. Vous pouvez à tout moment naviguer dans les pages à l'aide de l'*explorer* à gauche de votre écran (version ordinateur), ou à l'aide des boutons de navigation à la fin de chaque page. Cliquer sur le titre de la thèse en haut à gauche permet de revenir sur cette page.
-###### [[0. Préface|Introduction]]
+###### [[Plan Intro|Introduction]]
 ###### [[Matériel et méthodes]]
-###### [[Résultats]]
-###### [[1. Hétérogénéité]]
+###### [[0. Plan Résultats|Résultats]]
+###### [[0. Plan Discussion|Discussion]]
 
 
 ### Note sur l'utilisation du site

@@ -1,5 +1,9 @@
+# Abréviations
+
+[[Abréviations]]
 # Introduction
 
+[[0. Préface]]
 ## 1. Mise en place d'une réponse immunitaire mémoire par l'organisme
 
 [[1.1 Réponse Mémoire|1.1 Mise en place de la réponse mémoire par les lymphocytes T naïfs]]
@@ -24,15 +28,11 @@
 
 [[2.7 TRM Thérapies|2.7 Utilisation des lymphocytes T résidents mémoires dans des stratégies thérapeutiques]]
 
-
+[[3. Objectifs]]
 # Matériel et Méthodes
 
 [[Matériel et méthodes]]
-
-
 # Résultats
-
-[[Résultats]]
 
 [[1. Hétérogénéité des TIL TRM]]
 
@@ -68,4 +68,5 @@
 [[5. Conclusions]]
 # Annexes
 
+[[Liste des publications]]
 # Références

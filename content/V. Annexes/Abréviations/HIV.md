@@ -1,3 +1,0 @@
-# HIV
-
-- Human immunodeficiency viruses
