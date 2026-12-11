@@ -16,7 +16,7 @@ Plan Intro → i.-introduction/plan-intro
 Objectifs → i.-introduction/3.-objectifs
 Matériel et méthodes → ii.-matériel-et-méthodes/matériel-et-méthodes
 Plan Résultats → iii.-résultats/0.-plan-résultats
-\1. Hétérogénéité des TIL TRM → iii.-résultats/1.-hétérongénéité-des-til-trm
+1. Hétérogénéité des TIL TRM → iii.-résultats/1.-hétérogénéité-des-til-trm
 2. Génération in vitro de TRM-like → iii.-résultats/2.-génération-in-vitro-de-trm-like
 3. Impact clinique des TRM-like → iii.-résultats/3.-impact-clinique-des-trm-like
 4. Différences de fonctionnalité → iii.-résultats/4.-différences-de-fonctionnalité

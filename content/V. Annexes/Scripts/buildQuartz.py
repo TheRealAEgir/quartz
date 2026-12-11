@@ -60,8 +60,8 @@ dst_file = "C:/Users/10053234/Documents/Quartz/syntax-verified.md"
 # SOURCE / OUTPUT CONFIGURATION
 # ============================================================
 
-DICTIONARY_FILE = "V. Annexes/Abréviations.md"
-DICTIONARY_OUTPUT = "V. Annexes/Abréviations"
+DICTIONARY_FILE = "V. Annexes/Dictionnaire.md"
+DICTIONARY_OUTPUT = "V. Annexes/Dictionnaire"
 
 # Directory containing notes that should be processed
 # Adjust this to whatever identifies your "text" notes.
@@ -76,7 +76,7 @@ TEXT_SOURCES = [
 REPLACEMENT_FILE = "V. Annexes/Scripts/text_replacement.md"
 
 # Used by ConvertWikilinks
-DEFINITIONS_DIR = "V. Annexes/Abréviations"
+DEFINITIONS_DIR = "V. Annexes/Dictionnaire"
 
 # Characters allowed immediately before/after replacements
 BOUNDARIES = r''' ()\.,;:"[]\/-'’\n*<>'''
