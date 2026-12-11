@@ -1,6 +1,5 @@
-# Abréviations
 
-[[Abréviations]]
+[[Abréviations_PDF]]
 # Introduction
 
 [[0. Préface]]

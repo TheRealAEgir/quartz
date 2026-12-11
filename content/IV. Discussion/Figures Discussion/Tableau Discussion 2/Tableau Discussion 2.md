@@ -2,5 +2,5 @@
 
 | Article               | Facteur | Observations                                                                                   |
 | --------------------- | ------- | ---------------------------------------------------------------------------------------------- |
-| [[Dudek_Nature_2021]] | IL-15   | Le traitement *in vitro* de lymphocytes avec de l'IL-15 suffit à induire l'expression de PD-1. |
+| [[Dudek_Nature_2021]] | [[IL-15]]   | Le traitement *in vitro* de lymphocytes avec de l'IL-15 suffit à induire l'expression de [[PD-1]]. |
 

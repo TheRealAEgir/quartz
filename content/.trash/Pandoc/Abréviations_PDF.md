@@ -1,0 +1,183 @@
+# Abbreviations
+
+## Necessary abbreviations
+
+- **ADN**: Acide DésoxyriboNucléotidique
+- **ADP**: Adénosine DiPhosphate
+- **AMP**: Adénosine MonoPhosphate
+- **ATAC-seq**: Assay for Transposase-Acessible Chromatin with highthroughput sequencing
+- **ATP**: Adénosine TriPhosphate
+- **BCR**: Récepteur des lymphocytes B (B Cell Receptor en anglais)
+- **cAMP**: Adénosine MonoPhosphate cyclique
+- **CAR-T cell**: Cellule T à récepteur antigénique chimérique (Chimeric Antigen Receptor T cell en anglais)
+- **ChIP-seq**: Chromatin Immunoprecipitation with highthroughput sequencing
+- **CHU**: Centre Hospitalier Universitaire
+- **CMH**: Complexe Majeur d'Histocompatibilité
+- **DC**: Cellule Dendritique (*Dendritic Cell* en anglais)
+- **eADP**: Adénosine DiPhosphate extracellulaire
+- **eAMP**: Adénosine MonoPhosphate extracellulaire
+- **eATP**: Adénosine TriPhosphate extracellulaire
+- **EEC**: Lymphocyte T effecteur précoce (*Early Effector Effector Cell* en anglais)
+- **EFS**: Etablissement Français du Sang
+- **FC**: Cytométrie en flux (*Flow Cytometry* en anglais)
+- **FRT**: Appareil reproducteur féminin (*Female Reproductive Tract* en anglais)
+- **HCV**: Hepatitis C Virus
+- **HEV**: High Endothelial Venule
+- **HIV**: Human immunodeficiency viruses
+- **HSV**: Herpes Simplex Virus
+- **IAV**: Influenza A Virus
+- **ICB**: Thérapie par inhibiteur d'ICP (Immune-Checkpoint Blockade en anglais)
+- **ICP**: Checkpoint immunitaire
+- **IDO**: Indoleamine-pyrrole 2,3-dioxygenase
+- **IFN**: Interféron
+- **Kaede**: Kaede mouse model
+- **KO**: Déplétion d'un gène (*Knock-Out* en anglais)
+- **LCMV**: Lymphocytic ChorioMeningitis Virus
+- **LLEC**: Lymphocyte T effecteur à longue durée de vie (*Long Lived Effector Cell* en anglais)
+- **LM**: Listeria monocytogenes
+- **LN**: Ganglion lymphatique (*Lymph Node* en anglais)
+- **LP**: *Lamina Propria* - Couche de tissu située en dessous de l'épithélium dans les muqueuses, notamment l'intestin
+- **MPEC**: Lymphocyte T effecteur précurseur de cellule mémoire (*Memory Precursor Effector Cell* en anglais)
+- **NLT**: Organes hors organes lymphoïdes (*Non-Lymphoid Tissue* en anglais)
+- **OE**: Surexpression (*Over Expression* en anglais)
+- **OT-I**: Lymphocyte T CD8+ clonal spécifique du peptide SIINFEKL de la protéine ovalbumine (OVA). L'ovalbumine n'étant pas une protéine normalement exprimée par l'Homme ou dans les modèles murins, les lymphocytes OT-I sont souvent utilisé en combinaison avec des lignées de cellules tumorales ou des souches de virus modifiée pour exprimer cette protéine, ce qui résulte en un contrôle de l'activation des lymphocytes.
+- **OT-II**: Lymphocyte T CD4+ clonal spécifique du peptide SIINFEKL de la protéine ovalbumine (OVA). L'ovalbumine n'étant pas une protéine normalement exprimée par l'Homme ou dans les modèles murins, les lymphocytes OT-II sont souvent utilisé en combinaison avec des lignées de cellules tumorales ou des souches de virus modifiée pour exprimer cette protéine, ce qui résulte en un contrôle de l'activation des lymphocytes.
+- **OT-III**: Lymphocyte T CD8+ clonal spécifique de faible affinité pour le peptide SIINFEKL de la protéine ovalbumine (OVA). L'ovalbumine n'étant pas une protéine normalement exprimée par l'Homme ou dans les modèles murins, les lymphocytes OT-III sont souvent utilisé en combinaison avec des lignées de cellules tumorales ou des souches de virus modifiée pour exprimer cette protéine, ce qui résulte en un contrôle de l'activation des lymphocytes. Dans le cas des lymphocytes OT-III, ils peuvent être utilisés en comparaison avec les lymphocytes OT-I pour comparer l'effet de l'affinité antigénique.
+- **P14**: Lymphocyte T CD8+ clonal spécifique pour le peptide gp33 du virus LCMV
+- **PBMC**: Cellule mononuclée de sang périphérique (Peripheral Blood Mononuclear Cell en anglais)
+- **ROS**: Espèce réactive de l'oxygène (Reactive Oxygen Species en anglais)
+- **S1P**: Sphingosine 1 Phosphate
+- **SI**: Intestin grêle (*Small intestin* en anglais)
+- **SLEC**: Lymphocyte T effecteur à courte durée de vie (*Short Lived Effector Cell* en anglais)
+- **SLO**: Organe lymphoïde secondaire (Secondary Lymphoïd Organ en anglais)
+- **T<sub>CIRC</sub>**: Lymphocyte T circulant
+- **T<sub>CIRCM</sub>**: Lymphocyte T CIRCulant Mémoire
+- **T<sub>CM</sub>**: Lymphocyte T central mémoire
+- **T<sub>eff</sub>**: Lymphocyte T effecteur
+- **T<sub>EM</sub>**: Lymphocyte T effecteur mémoire
+- **T<sub>EMRA</sub>**: Lymphocyte T effecteur mémoire réexprimant CD45RA
+- **T<sub>EX-TERM</sub>**: Lymphocyte T épuisé de façon terminale (*Terminally EXhausted T cell* en anglais)
+- **T<sub>EX</sub>**: Lymphocyte T épuisé (*EXhausted T cell* en anglais)
+- **T<sub>mem</sub>**: Lymphocyte T mémoire
+- **T<sub>naïf</sub>**: Lymphocyte T naïf
+- **T<sub>naïfs</sub>**: Lymphocytes T naïfs
+- **T<sub>PEX</sub>**: Lymphocyte T progéniteur épuisé (*Progenitor EXhausted T cell* en anglais)
+- **T<sub>reg</sub>**: Lymphocyte T REGulateur
+- **T<sub>RM</sub>**: Lymphocyte T résident mémoire
+- **TCR**: Récepteur des lymphocytes T (T Cell Receptor en anglais)
+- **TCR-T cell**: Les TCR-T cell sont des lymphocytes T modifiés pour exprimer un TCR spécifique d'un antigène d'intérêt dans un but thérapeutique
+- **Tétramère**: Les tétramères sont des molécules artificielles ayant pour but de vérifier la réactivité antigénique d'un lymphocyte.
+- **Trogocytose**: Processus durant lequel le lymphocyte échange une partie de sa membrane avec sa cellule cible
+- **VV**: Vaccinia virus
+
+## Unnecessary abbreviations
+
+- **2B4**: Aussi connu sous le nom de CD244 ou SLAMF4
+- **4-1BB**: Aussi connu sous le nom de TNFRSF9 ou CD137
+- **AHR**: Aryl Hydrocarbon Receptor
+- **BATF**: Basic leucine zipper Transcription Factor
+- **BCL2**: B-cell lymphoma 2
+- **BHLHE40**: Basic Helix-Loop-Helix E40
+- **BIM**: BCL-2 Interacting Mediator of cell death
+- **BLIMP-1**: B Lymphocyte-Induced Maturation Protein-1 (codé par PRDM1)
+- **BrdU**: Bromodésoxyuridine
+- **CCL19**: C-C motif chemokine ligand 19
+- **CCL21**: C-C motif chemokine ligand 21
+- **CCL5**: C-C motif chemokine ligand 5 (aussi connu sous le nom de RANTES)
+- **CCR10**: C-C chemokine receptor type 10
+- **CCR4**: C-C chemokine receptor type 4
+- **CCR6**: C-C chemokine receptor type 6
+- **CCR7**: C-C chemokine receptor type 7
+- **CCR8**: C-C chemokine receptor type 8
+- **CCR9**: C-C chemokine receptor type 9
+- **CD**: Cluster of Differentiation
+- **CD101**: Cluster of Differentiation 101 (aussi connu sous le nom de IGSF2)
+- **CD103**: Cluster of Differentiation 103 (codé par ITGAE)
+- **CD122**: Cluster of Differentiation 122 (aussi connu et codé sous le nom de IL2RB)
+- **CD127**: Cluster of Differentiation 127 (aussi connu et codé sous le nom de IL7R)
+- **CD25**: Cluster of Differentiation 25 (aussi connu et codé sous le nom de IL2RA)
+- **CD28**: Cluster of Differentiation 28
+- **CD36**: Cluster of Differentiation 36
+- **CD39**: Cluster of Differentiation 39
+- **CD45**: Cluster of Differentiation 45
+- **CD45RA**: Cluster of Differentiation 45 isoform RA
+- **CD45RO**: Cluster of Differentiation 45 isoform RO
+- **CD49a**: Cluster of Differentiation 49a (aussi connu sous le nom de VLA-1)
+- **CD49d**: Cluster of Differentiation 49d
+- **CD57**: Cluster of Differentiation 57 (codé par B3GAT1)
+- **CD62L**: Cluster of Differentiation 62L (aussi connu sous le nom de L-sélectine, et codé par SELL)
+- **CD69**: Cluster of Differentiation 69
+- **CD7**: Cluster of Differentiation 7
+- **CD73**: Cluster of Differentiation 73
+- **CD94**: Cluster of Differentiation 94 (aussi connu sous le nom de NKG2)
+- **CFSE**: Carboxyfluorescein succinimidyl ester
+- **CLA**: Cutaneous Lymphocyte-Associated antigen
+- **Clonotype**: Un clonotype est le nom donné à plusieurs lymphocytes partageant les mêmes séquences TCR, ce qui implique leur activation et expansion clonale.
+- **CRE-LOX**: Le système CRE-LOX est utilisé pour effectuer des manipulations géniques. Il est constitué d'une enzyme, la CRE recombinase, qui est capable de couper un fragment d'ADN au niveau des sites loxP. Elle permet notamment d'effectuer des KO conditionnels et/ou inductible, en plaçant l'expression de la CRE recombinase sous le contrôle d'un promoteur d'intérêt ou d'un promoteur inductible par un traitement exogène. Ce système est aussi utilisé pour les modèles de fate mapping.
+- **CRTAM**: Cytotoxic And Regulatory T Cell Molecule
+- **CTLA-4**: Cytotoxic T-Lymphocyte-Associated protein 4 (codé par CD152)
+- **CX3CR1**: C-X-3C chemokine Receptor type 1
+- **CXCL10**: C-X-C motif chemokine ligand 10
+- **CXCL13**: C-X-C motif chemokine ligand 13
+- **CXCL16**: C-X-C motif chemokine ligand 16
+- **CXCL9**: C-X-C motif chemokine ligand 9
+- **CXCR3**: C-X-C chemokine Receptor type 3
+- **CXCR4**: C-X-C chemokine Receptor type 4
+- **CXCR5**: C-X-C chemokine Receptor type 5
+- **CXCR6**: C-X-C chemokine Receptor type 6
+- **DNMT3A**: DNA MethylTransferase 3A
+- **DUSP6**: Dual specificity phosphatase 6
+- **EOMES**: Eomesdermin
+- **FABP4**: Fatty Acid Binding Protein 4
+- **FABP5**: Fatty Acid Binding Protein 5
+- **FAS**: Fas cell surface death receptor
+- **fate mapping**: Le fate mapping regroupe un ensemble de techniques permettant de marquer de manière irréversible une cellule. Si le fate mapping est utilisé sur le promoteur d'un gène, alors il peut distinguer les cellules ayant déjà exprimé ce gène, même si elle ne l'exprime plus.
+- **FOXO1**: Forkhead Box O1
+- **FOXP1**: Forkhead Box P1
+- **FTY720**: Le FTY720 est un inhibiteur chimique de S1PR1. S1PR1 permet notamment la sortie des lymphocytes depuis les SLO jusqu'au sang, et son utilisation résulte en un blocage des lymphocytes dans les SLO. Il est notamment utilisé pour créer un environnement où les NLT ne sont constitués que de cellules résidentes (les cellules circulantes étant bloquées dans les SLO), ce qui permet de quantifier l'importance relative de ces deux types de cellules.
+- **HIC1**: HIC ZBTB Transcriptional Repressor 1
+- **HOBIT**: Homolog of BLIMP-1 In T cell (codé par ZNF683)
+- **ICOS**: Inducible T-cell costimulator
+- **IFNa**: Interféron alpha
+- **IFNb**: Interféron beta
+- **IFNg**: Interféron gamma
+- **IL-10**: Interleukine 10
+- **IL-12**: Interleukine 12
+- **IL-15**: L'interleukine 15 joue un rôle majeur dans la survie des lymphocytes T mémoires et qui est particulièrement importante pour la différenciation des TRM.
+- **IL-17**: Interleukine 17
+- **IL-18**: Interleukine 18
+- **IL-2**: Interleukine 2
+- **IL-21**: Interleukine 21
+- **IL-22**: Interleukine 22
+- **IL-23**: Interleukine 23
+- **IL-4**: Interleukine 4
+- **IL-5**: Interleukine 5
+- **IL-6**: Interleukine 6
+- **IL-7**: Interleukine 7
+- **IRF4**: Interferon Regulatory Factor 4
+- **Ki67**: Ki67 est un antigène utilisé comme marqueur des cellules en prolifération.
+- **KLRG1**: Killer cell lectin-like receptor subfamily G member 1
+- **LAG3**: Lymphocyte-activation gene 3
+- **Ly6C**: Lymphocyte antigen 6
+- **NFAT**: Nuclear Factor of Activated T cells
+- **NKG2A**: Killer cell lectin-like receptor subfamily A member 2
+- **NOTCH1**: Neurogenic locus notch homolog protein 1
+- **NR3C1**: Nuclear Receptor Subfamily 3 Group C Member 1
+- **P2RX7**: P2X purinoceptor 7
+- **Parabiose**: La parabiose est une technique qui consiste à relier la circulation sanguine par chirurgie. Ce modèle est important dans l'étude des TRM, car il permet de valider expérimentalement la résidence des cellules. Par exemple, alors que la proportion de cellules circulantes provenant de l'hôte et du parabiont s'équilibre dans le sang, les TRM ne sont pas partagés dans les souris et les organes contenant des TRM ont une plus forte proportion de cellules autologues.
+- **PD-1**: Programmed Death 1 (codé par PDCD1)
+- **PD-L1**: Programmed Death-Ligand 1
+- **PPARG**: Peroxisome Proliferator Activated Receptor Gamma
+- **RUNX3**: RUNX family transcription factor 3
+- **S1PR1**: Sphingosine-1-Phosphate Receptor 1
+- **T-bet**: T-Box Expressed in T cells (codé par Tbx21)
+- **TCF1**: Transcription Factor 7 (codé par TCF7)
+- **TGFb**: Transforming growth factor beta
+- **TIGIT**: T cell immunoreceptor with Ig and ITIM domains
+- **TIM3**: T-cell immunoglobulin and mucin-domain containing-3 (codé par HAVCR2)
+- **TNFa**: Tumor necrosis factor alpha
+- **TOX**: Thymocyte selection-associated high mobility group box protein
+- **transplantation**: La transplantation consiste à transférer un organe ou tissu d'un organisme à un autre. Elle peut être utilisée dans des but variés, mais dans le cadre de l'étude des TRM, elle est utilisée pour tester la résidence des lymphocytes. En effet, si un tissu contenant des TRM marqués de façon congénique est transplanté dans un autre organisme, alors les cellules résidentes ne recirculent pas en dehors du greffon.
+- **VCAM1**: Vascular Cell Adhesion Molecule 1
+- **VHL**: Von Hippel-Lindau tumor suppressor
+- **YY1**: Ying Yang 1

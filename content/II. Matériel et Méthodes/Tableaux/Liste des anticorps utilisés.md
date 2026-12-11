@@ -14,9 +14,9 @@
 | Anti-CD127-Bv421; Clone A019D5    | BioLegend      | Cat#351310; RRID : AB_10960140         |
 | Anti-CD226-PerCP5.5; Clone 11A8   | BioLegend      | Cat#338314; RRID : AB_2566597          |
 | Anti-CD27-FITC; Clone M-T271      | BioLegend      | Cat#356404; RRID : AB_2561788          |
-| Anti-CD28-APC; Clone CD28.2       | BioLegend      | Cat#302912; RRID : AB_314314           |
-| Anti-CD28-Bv650; Clone CD28.2     | BioLegend      | Cat#302946; RRID : AB_2616855          |
-| Anti-CD28-PED; Clone CD28.2       | BioLegend      | Cat#302942; RRID : AB_2564234          |
+| Anti-CD28-APC; Clone [[CD28]].2       | BioLegend      | Cat#302912; RRID : AB_314314           |
+| Anti-CD28-Bv650; Clone [[CD28]].2     | BioLegend      | Cat#302946; RRID : AB_2616855          |
+| Anti-CD28-PED; Clone [[CD28]].2       | BioLegend      | Cat#302942; RRID : AB_2564234          |
 | Anti-CD38-FITC; Clone HIT2        | BD Biosciences | Cat#555459; RRID : AB_395852           |
 | Anti-CD39-Bv605;                  | SONY           | Cat#328236; RRID : not registered      |
 | Anti-CD39-PED; Clone A1           | BioLegend      | Cat#328224; RRID : AB_2564319          |
@@ -63,7 +63,7 @@
 | Anti-CCR7-FITC; Clone G043H7      | BioLegend      | Cat#353216; RRID : AB_10916386         |
 | Anti-CD14-Bv605; Clone M5E2       | BD Biosciences | Cat#564054; RRID : AB_2687593          |
 | Anti-CD25-PeCy7; Clone BC96       | BioLegend      | Cat#302612; RRID : AB_314282           |
-| Anti-CD28-A700; Clone CD28.2      | BioLegend      | Cat#302920; RRID : AB_528786           |
+| Anti-CD28-A700; Clone [[CD28]].2      | BioLegend      | Cat#302920; RRID : AB_528786           |
 | Anti-CD33-Bv510; Clone WM53       | BD Biosciences | Cat#563257; RRID : AB_2738102          |
 | Anti-CD41-PB; Clone HIP8          | BioLegend      | Cat#303714; RRID : AB_10696421         |
 | Anti-CD4-APC; Clone RPA-T4        | BD Biosciences | Cat#555349; RRID : AB_398593           |

@@ -24,11 +24,13 @@ import re
 import sys
 from pathlib import Path
 from urllib.parse import quote, unquote
-
+import subprocess
 
 SOURCE = "V. Annexes/Pandoc/Full links.md"
 OUTPUT = "V. Annexes/Pandoc/Full.md"
 
+# Convert PDF dictionnary
+subprocess.run([sys.executable, "V. Annexes/Scripts/Convertion/ConvertPDFDictionary.py"], check=True)
 
 # Shorthand-to-Unicode replacement rules (one rule per line: original → replacement).
 REPLACEMENT_FILE = "V. Annexes/Scripts/text_replacement.md"

@@ -1,8 +1,177 @@
+
 # Abréviations
 
 
-T<sub>RM</sub> : Lymphocyte T résident mémoire
-T<sub>EM</sub> : Lymphocyte T effecteur mémoire
+<u>Note :</u> La liste suivante a été séparée en deux, et les protéines ont été séparées. Un glossaire des termes les plus importants pour la compréhension a aussi été écrit à la suite.
+
+## Acronymes
+
+
+|  |  |
+|:---|:---|
+| **ADN** — Acide DésoxyriboNucléotidique | **APC** — Type de fluorochrome (*Allophycocyanin*) |
+| **ARN** — Acide RiboNucléotidique | **ARNm** — Acide RiboNucléotidique messager |
+| **ATP** — Adénosine TriPhosphate | **BBKNN** — *Batch balanced K-nearest neighbor* |
+| **BC** — Cancer du sein (*Breast Cancer* en anglais) | **BM** — Moëlle osseuse (*Bone Marrow* en anglais) |
+| **BrdU** — Bromodésoxyuridine (voir aussi BrdU - technique) | **BV** — Type de fluorochrome (*Brillant Violet*) |
+| **cAMP** — Adénosine MonoPhosphate cyclique | **CAR-T** — Cellule T à récepteur antigénique chimérique (Chimeric Antigen Receptor T cell en anglais) |
+| **CDR3** — Région variable du TCR (*Complementarity-determining region 3* en anglais) | **CFSE** — Carboxyfluorescein succinimidyl ester (voir aussi CFSE - technique) |
+| **CHU** — Centre Hospitalier Universitaire | **CI** — Intervalle de confiance (*Confidence Interval* en anglais) |
+| **CMH** — Complexe Majeur d'Histocompatibilité | **CR** — Réponse complète (*Complete Response* en anglais) |
+| **CRC** — Cancer colorectal (*Colorectal Cancer* en anglais) | **CRC-LM** — Métastase hépatique de cancer colorectal (*Colorectal Cancer-Liver Metastasis* en anglais) |
+| **CRISPR** — Technique de biologie moléculaire permettant l'édition du génome (*Clustered Regularly Interspaced Short Palindromic Repeats* en anglais). Aussi appelée CRISPR-Cas ou CRISPR-Cas9 (pour la variante la plus commune). | **DC** — Cellule Dendritique (*Dendritic Cell* en anglais) |
+| **DC3** — Cellule Dendritique de type 3 (*Type 3 Dendritic Cell* en anglais) | **DEG** — Gène différentiellement exprimé (*Differentially Expressed Gene* en anglais) |
+| **DESeq2** — Differential Expression analysis for Sequence count data 2 | **DMEM** — Milieu de culture (*Dulbecco's Modified Eagle Medium* en anglais) |
+| **DMSO** — Diméthylsulfoxyde (Solvant et agent cryoprotecteur) | **DNFB** — 1-fluoro-2,4-dinitrobenzène (voir aussi DNFB - technique) |
+| **E:T** — *Effecteur:Target* (ratio pour les cocultures) | **eATP** — Adénosine TriPhosphate extracellulaire |
+| **EDTA** — Acide éthylènediaminetétraacétique (agent chélateur) | **EEC** — Lymphocyte T effecteur précoce (*Early Effector Cell* en anglais) |
+| **EFS** — Etablissement Français du Sang | **FACS** — Tri cellulaire basé sur la fluorescence (*Fluorescence-Activated Cell Sorting* en anglais) |
+| **FC** — Cytométrie en flux (*Flow Cytometry* en anglais) | **FDR** — Taux de faux-positifs (interprétation similaire à la *p*-value) (*False Discovery Rate* en anglais) |
+| **FITC** — Type de fluorochrome (*Fluorescein*) | **FRT** — Appareil reproducteur féminin (*Female Reproductive Tract* en anglais) |
+| **FTY720** — Fingolimod (voir aussi FTY720 - technique) | **GSEA** — *Gene Set Enrichment Analysis* |
+| **HCV** — Hepatitis C Virus | **HEV** — High Endothelial Venule |
+| **HGSOC** — Cancer de l'ovaire séreux à haut grade (*High-Grade Serous Ovarian Cancer* en anglais) | **HIV** — Human immunodeficiency viruses |
+| **HNSCC** — Carcinome de la tête et du cou (*Head and Neck Squamous Cell Carcinoma* en anglais) | **HSV** — Herpes Simplex Virus |
+| **IAV** — Influenza A Virus | **ICB** — Thérapie par inhibiteur d'ICP (Immune-Checkpoint Blockade en anglais) |
+| **ICP** — Checkpoint immunitaire | **IEL** — Lymphocyte intra-épiderme (*Intra-Epithelial Lymphocyte* en anglais) |
+| **IF** — Immunofluorescence | **IFN** — Interféron |
+| **IHC** — Immunohistochimie | **KO** — Déplétion d'un gène (*Knock-Out* en anglais) |
+| **LC** — Cancer des poumons (*Lung Cancer* en anglais) | **LCMV** — Lymphocytic ChorioMeningitis Virus |
+| **LLEC** — Lymphocyte T effecteur à longue durée de vie (*Long Lived Effector Cell* en anglais) | **LLM** — Modèle d'intelligence artificielle entraîné sur le langage (*Large Language Model* en anglais) |
+| **LM** — Listeria monocytogenes | **LN** — Ganglion lymphatique (*Lymph Node* en anglais) |
+| **LP** — *Lamina Propria* - Couche de tissu située en dessous de l'épithélium dans les muqueuses, notamment l'intestin | **MACS** — Tri cellulaire basé sur le magnétisme (*Magnetic-Activated Cell Sorting* en anglais) |
+| **MAIT** — Lymphocyte T invariant associé aux muqueuses (*Mucosal Invariant Associated T cell* en anglais) | **MPEC** — Lymphocyte T effecteur précurseur de cellule mémoire (*Memory Precursor Effector Cell* en anglais) |
+| **mRNA** — Acide RiboNucléotidique messager (*messenger RiboNucleotidic Acid* en anglais) | **MSI** — Microsatellite instable |
+| **MSS** — Microsatellite stable | **NK** — Natural Killer |
+| **NKT** — Natural Killer T cells | **NLT** — Organes hors organes lymphoïdes (*Non-Lymphoid Tissue* en anglais) |
+| **NSCLC** — Cancer des poumons non à petites cellules (*Non-Small Cell Lung Cancer* en anglais) | **OE** — Surexpression (*Over Expression* en anglais) |
+| **OS** — Survie globale (*Overall Survival* en anglais) | **OVA** — Ovalbumine |
+| **PBMC** — Cellule mononuclée de sang périphérique (Peripheral Blood Mononuclear Cell en anglais) | **PBS** — Tampon phosphate (*Phosphate-Buffered Saline* en anglais) |
+| **PC** — Composante principale (voir PCA) | **PCA** — Analyse par composantes principales (*Principal Component Analysis* en anglais) |
+| **PD** — Maladie en progression (*Progressive Disease* en anglais) | **PE** — Type de fluorochrome (*Phycoerythrin*) |
+| **PFS** — Survie sans progression (du traitement) (*Progression-Free Survival* en anglais) | **PR** — Réponse Partielle (*Partial Response* en anglais) |
+| **QC** — Contrôle qualité (*Quality Check* en anglais) | **RFS** — Survie sans récurrence (du traitement) (*Recurrence-Free Survival* en anglais) |
+| **RNA** — Acide RiboNucléotidique (*RiboNucleotidic Acid* en anglais) | **RNA-seq** — Séquençage des ARN |
+| **RPCA** — *Reciprocal Principal Component Analysis* | **RPMI** — Milieu de culture (*Roswell Park Memorial Institute medium* en anglais) |
+| **S1P** — Sphingosine 1 Phosphate | **scRNA-seq** — Séquençage des ARN à l'échelle de la cellule unique (*Single-Cell RNA sequencing* en anglais) |
+| **scRNA-TCR-seq** — Séquençage des ARN et des TCR à l'échelle de la cellule unique (*Single-Cell RNA sequencing* en anglais) | **SD** — Maladie stable (*Stable Disease* en anglais) |
+| **SEM** — Erreur type de la moyenne (*Standard error of the mean* en anglais) | **SI** — Intestin grêle (*Small intestin* en anglais) |
+| **SLEC** — Lymphocyte T effecteur à courte durée de vie (*Short Lived Effector Cell* en anglais) | **SLO** — Organe lymphoïde secondaire (Secondary Lymphoïd Organ en anglais) |
+| **T<sub>CIRC</sub>** — Lymphocyte T circulant | **T<sub>CIRCM</sub>** — Lymphocyte T circulant mémoire |
+| **T<sub>CM</sub>** — Lymphocyte T central mémoire | **T<sub>eff</sub>** — Lymphocyte T effecteur |
+| **T<sub>EM</sub>** — Lymphocyte T effecteur mémoire | **T<sub>EMRA</sub>** — Lymphocyte T effecteur mémoire réexprimant CD45RA |
+| **T<sub>EX-TERM</sub>** — Lymphocyte T épuisé de façon terminale (*Terminally EXhausted T cell* en anglais) | **T<sub>EX</sub>** — Lymphocyte T épuisé (*EXhausted T cell* en anglais) |
+| **T<sub>mem</sub>** — Lymphocyte T mémoire | **T<sub>naïf</sub>** — Lymphocyte T naïf |
+| **T<sub>naïfs</sub>** — Lymphocytes T naïfs | **T<sub>PEX</sub>** — Lymphocyte T progéniteur épuisé (*Progenitor EXhausted T cell* en anglais) |
+| **T<sub>reg</sub>** — Lymphocyte T REGulateur | **T<sub>RM</sub>** — Lymphocyte T résident mémoire |
+| **Tc17** — Lymphocyte T cytotoxic 17 (*Type 17 cytotoxic T cell* en anglais) | **TCGA** — *The Cancer Genome Atlas* |
+| **TCR** — Récepteur des lymphocytes T (T Cell Receptor en anglais) | **TFH** — Lymphocyte T folliculaire helper (*Follicular Helper T cell* en anglais) |
+| **T<sub>H1</sub>** — Lymphocyte T helper 1 (*Type 1 Helper T cell* en anglais) | **T<sub>H17</sub>** — Lymphocyte T helper 17 (*Type 17 Helper T cell* en anglais) |
+| **T<sub>H2</sub>** — Lymphocyte T helper 2 (*Type 2 Helper T cell* en anglais) | **TIL** — Lymphocyte T infiltrant la tumeur (*Tumor Infiltrating Lymphocyte* en anglais) |
+| **TLS** — Structure lymphoïde tertiaire (*Tertiary Lymphoid Structure* en anglais) | **TME** — Microenvironnement tumoral (*Tumor Micro-Environnement* en anglais) |
+| **TNBC** — Cancer du sein triple négatif (*Triple Negative Breast Cancer* en anglais) | **Tγδ** — Lymphocyte Tγδ |
+| **UMAP** — *Uniform Manifold Approximation and Projection* | **VV** — Vaccinia virus |
+| **WT** — Type sauvage (*Wild-Type* en anglais) |  |
+
+## Protéines
+
+
+|  |  |
+|:---|:---|
+| **2B4** — Aussi connu sous le nom de CD244 ou SLAMF4 | **4-1BB** — Aussi connu sous le nom de TNFRSF9 ou CD137 |
+| **AHR** — Aryl Hydrocarbon Receptor | **AP-1** — Activation Protein 1 |
+| **BACH2** — BACH Transcriptional Regulator 2 | **BATF** — Basic leucine zipper Transcription Factor |
+| **BCL-6** — B-cell lymphoma 6 | **BCL2** — B-cell lymphoma 2 |
+| **BHLHE40** — Basic Helix-Loop-Helix E40 | **BIM** — BCL-2 Interacting Mediator of cell death |
+| **BLIMP-1** — B Lymphocyte-Induced Maturation Protein-1 (codé par PRDM1) | **CCL19** — C-C motif chemokine ligand 19 |
+| **CCL21** — C-C motif chemokine ligand 21 | **CCL5** — C-C motif chemokine ligand 5 (aussi connu sous le nom de RANTES) |
+| **CCR10** — C-C chemokine receptor type 10 | **CCR4** — C-C chemokine receptor type 4 |
+| **CCR6** — C-C chemokine receptor type 6 | **CCR7** — C-C chemokine receptor type 7 |
+| **CCR8** — C-C chemokine receptor type 8 | **CCR9** — C-C chemokine receptor type 9 |
+| **CD** — Cluster of Differentiation | **CD101** — Cluster of Differentiation 101 (aussi connu sous le nom de IGSF2) |
+| **CD103** — Cluster of Differentiation 103 (codé par ITGAE) | **CD107a** — Cluster of Differentiation 107 a (codé par LAMP1) |
+| **CD122** — Cluster of Differentiation 122 (aussi connu et codé sous le nom de IL2RB) | **CD127** — Cluster of Differentiation 127 (aussi connu et codé sous le nom de IL7R) |
+| **CD141** — Cluster of Differentiation 141 | **CD160** — Cluster of Differentiation 160 |
+| **CD161** — Cluster of Differentiation 161 (codé par KLRB1) | **CD1c** — Cluster of Differentiation 1c |
+| **CD200R** — Cluster of Differentiation 200 receptor | **CD226** — Cluster of Differentiation 226 (aussi connu sous le nom de DNAM-1) |
+| **CD24** — Cluster de Differentiation 24 | **CD25** — Cluster of Differentiation 25 (aussi connu et codé sous le nom de IL2RA) |
+| **CD27** — Cluster of Differentiation 27 | **CD28** — Cluster of Differentiation 28 |
+| **CD36** — Cluster of Differentiation 36 | **CD38** — Cluster of Differentiation 38 |
+| **CD39** — Cluster of Differentiation 39 (codé par le gène ENTPD1) | **CD45** — Cluster of Differentiation 45 |
+| **CD45RA** — Cluster of Differentiation 45 isoform RA | **CD45RO** — Cluster of Differentiation 45 isoform RO |
+| **CD49a** — Cluster of Differentiation 49a (aussi connu sous le nom de VLA-1, codé par ITGA1) | **CD49d** — Cluster of Differentiation 49d |
+| **CD57** — Cluster of Differentiation 57 (construit à partir du produit de la protéine codée par B3GAT1) | **CD62L** — Cluster of Differentiation 62L (aussi connu sous le nom de L-sélectine, et codé par SELL) |
+| **CD69** — Cluster of Differentiation 69 | **CD7** — Cluster of Differentiation 7 |
+| **CD70** — Cluster of Differentiation 70 | **CD73** — Cluster of Differentiation 73 |
+| **CD94** — Cluster of Differentiation 94 (aussi connue sous le nom de KLRD1) | **CLA** — Cutaneous Lymphocyte-Associated antigen |
+| **CLEC9A** — C-type lectin domain family 9 member A | **CRTAM** — Cytotoxic And Regulatory T Cell Molecule |
+| **CTLA-4** — Cytotoxic T-Lymphocyte-Associated protein 4 (codé par CD152) | **CX3CR1** — C-X-3C chemokine Receptor type 1 |
+| **CXCL10** — C-X-C motif chemokine ligand 10 | **CXCL13** — C-X-C motif chemokine ligand 13 |
+| **CXCL16** — C-X-C motif chemokine ligand 16 | **CXCL9** — C-X-C motif chemokine ligand 9 |
+| **CXCR3** — C-X-C chemokine Receptor type 3 | **CXCR4** — C-X-C chemokine Receptor type 4 |
+| **CXCR5** — C-X-C chemokine Receptor type 5 | **CXCR6** — C-X-C chemokine Receptor type 6 |
+| **DNMT3A** — DNA MethylTransferase 3A | **DUSP6** — Dual specificity phosphatase 6 |
+| **ENTPD1** — *Ectonucleoside triphosphate diphosphohydrolase-1* (code la protéine CD39) | **EOMES** — Eomesdermin |
+| **EZH2** — *Enhancer Of Zeste 2 Polycomb Repressive Complex 2 Subunit* | **FABP4** — *Fatty Acid Binding Protein 4* |
+| **FABP5** — *Fatty Acid Binding Protein 5* | **FAS** — *Fas cell surface death receptor* |
+| **FOS** — Fos Proto-Oncogene, AP-1 Transcription Factor Subunit | **FOSB** — FosB Proto-Oncogene, AP-1 Transcription Factor Subunit |
+| **FOSL1** — Fos like 1 Proto-Oncogene, AP-1 Transcription Factor Subunit | **FOXO1** — *Forkhead Box O1* |
+| **FOXP1** — *Forkhead Box P1* | **FOXP3** — *Forkhead Box P3* |
+| **GNLY** — Granulysin | **GZMB** — Granzyme B |
+| **HAVCR2** — *Hepatitis A virus cellular receptor 2* (code la protéine TIM3) | **HIC1** — HIC ZBTB Transcriptional Repressor 1 |
+| **HOBIT** — Homolog of BLIMP-1 In T cell (codé par ZNF683 chez l'Homme et Zfp683 chez la souris) | **ICOS** — Inducible T-cell costimulator |
+| **ID2** — Inhibitor Of DNA Binding 2 | **ID3** — Inhibitor Of DNA Binding 3 |
+| **IFNa** — Interféron alpha | **IFNAR1** — *Interferon-alpha/beta receptor alpha chain* |
+| **IFNAR2** — *Interferon-alpha/beta receptor beta chain* | **IFNb** — Interféron beta |
+| **IFN-γ** — Interféron gamma | **IL-10** — Interleukine 10 |
+| **IL-12** — Interleukine 12 | **IL-15** — L'interleukine 15 joue un rôle majeur dans la survie des lymphocytes T mémoires et qui est particulièrement importante pour la différenciation des T<sub>RM</sub>. |
+| **IL-17a** — Interleukine 17a | **IL-18** — Interleukine 18 |
+| **IL-2** — Interleukine 2 | **IL-21** — Interleukine 21 |
+| **IL-21R** — Récepteur à l'IL-21. | **IL-22** — Interleukine 22 |
+| **IL-23** — Interleukine 23 | **IL-2RG** — Chaine commune des récepteurs aux cytokines de 1. |
+| **IL-4** — Interleukine 4 | **IL-5** — Interleukine 5 |
+| **IL-6** — Interleukine 6 | **IL-7** — Interleukine 7 |
+| **IRF4** — Interferon Regulatory Factor 4 | **ITGA6** — Integrin Alpha 6 |
+| **ITGA8** — Integrin Alpha 8 | **ITGAE** — *Integrin alpha E* (code la protéine CD103) |
+| **Ki67** — Ki67 est un antigène utilisé comme marqueur des cellules en prolifération. | **KLF2** — Kruppel-Like Factor 2 |
+| **KLRG1** — Killer cell lectin-like receptor subfamily G member 1 | **LAG3** — Lymphocyte-activation gene 3 |
+| **Ly6C** — Lymphocyte antigen 6 | **NFAT** — Nuclear Factor of Activated T cells |
+| **NKG2A** — Killer cell lectin-like receptor subfamily A member 2 | **NOTCH1** — Neurogenic locus notch homolog protein 1 |
+| **NR3C1** — Nuclear Receptor Subfamily 3 Group C Member 1 | **NR4A1** — Nuclear Receptor 4A1 |
+| **NR4A2** — Nuclear Receptor 4A2 | **NR4A3** — Nuclear Receptor 4A3 |
+| **OX40** — OX40 (aussi connu sous le nom de TNFRSF4 ou CD134) | **P2RX7** — P2X purinoceptor 7 |
+| **PD-1** — Programmed Death 1 (codé par PDCD1) | **PD-L1** — Programmed Death-Ligand 1 |
+| **PDCD1** — Programmed Death 1 (code la protéine PD-1) | **PPARG** — Peroxisome Proliferator Activated Receptor Gamma |
+| **PRC2** — *Polycomb Repressive Complex 2* | **PRF1** — Perforine 1 |
+| **RUNX3** — RUNX family transcription factor 3 | **S1PR1** — Sphingosine-1-Phosphate Receptor 1 |
+| **SMAD2** — SMAD Family Member 2 | **SMAD3** — SMAD Family Member 3 |
+| **STAT3** — Signal transducer and activator of transcription 3 | **T-bet** — T-Box Expressed in T cells (codé par Tbx21) |
+| **TCF1** — Transcription Factor 1 (codé par TCF7) | **TGF-β** — Transforming growth factor beta |
+| **TIGIT** — T cell immunoreceptor with Ig and ITIM domains | **TIM3** — T-cell immunoglobulin and mucin-domain containing-3 (codé par HAVCR2) |
+| **TNF-α** — Tumor necrosis factor alpha | **TOX** — Thymocyte selection-associated high mobility group box protein |
+| **TOX2** — TOX High Mobility Group Box Family Member 2 | **VCAM1** — Vascular Cell Adhesion Molecule 1 |
+| **VDR** — Vitamin D Receptor | **VHL** — Von Hippel-Lindau tumor suppressor |
+| **YY1** — Ying Yang 1 | **ZNF683** — Zinc Finger protein 683 (gène codant la protéine HOBIT) |
+
+## Glossaire
+
+
+|  |  |
+|:---|:---|
+| **ATAC-seq** — Assay for Transposase-Accessible Chromatin with sequencing | **BrdU (technique)** — Technique : Le BrdU est un analogue de la thymidine dont le niveau d'incorporation est proportionnel avec la durée de contact et la prolifération cellulaire. Celui-ci peut être mesurée par la suite en utilisant des anticorps spécifiques et est donc utilisé pour étudier le niveau de prolifération des cellules. |
+| **CellChat** — CellChat est un package R qui regroupe des méthodes permettant l'inférence d'un réseau de communication cellule-cellule dans un jeu de donné de scRNA-seq | **CFSE (technique)** — Technique : Le CFSE est une molécule fluorescente capable de rentrer dans les cellules, d'y rester et d'être transmise à sa descendance. Lors d'une division cellulaire, la moitié des molécules de CFSE sont transmises à chaque cellules filles. Ainsi, le CFSE est utilisé pour suivre la descendance d'une cellule, mais aussi pour mesurer le niveau et le nombre de proliférations. |
+| **ChIP-seq** — Chromatin Immunoprecipitation with sequencing | **Clonotype** — Un clonotype est le nom donné à plusieurs lymphocytes partageant les mêmes séquences TCR, ce qui implique leur activation et expansion clonale. |
+| **CRE-LOX** — Le système CRE-LOX est utilisé pour effectuer des manipulations géniques. Il est constitué d'une enzyme, la CRE recombinase, qui est capable de couper un fragment d'ADN au niveau des sites loxP. Elle permet notamment d'effectuer des KO conditionnels et/ou inductible, en plaçant l'expression de la CRE recombinase sous le contrôle d'un promoteur d'intérêt ou d'un promoteur inductible par un traitement exogène. Ce système est aussi utilisé pour les modèles de fate mapping. | **destiny** — Destiny est un package R permettant de calculer des *diffusion map*, une forme de réduction de dimensionnalité dont le but est de garder une structure proche de la trajectoire de différenciation. Il est utilisé pour calculer des *Diffusion Component (DC)*, qui peuvent être utilisé à la suite pour une UMAP ou pour les méthodes d'inférence de trajectoire. |
+| **DNFB (technique)** — Technique : Le DNFB est une molécule irritante pouvant être injectée dans un organisme pour créer une inflammation locale. Dans le cas de l'étude des T<sub>RM</sub>, le DNFB a été utilisé à de nombreuses reprises car il permet de recruter des cellules dans un site précis. Le recrutement de cellules activées dans la peau par le DNFB chez la souris suffit à la génération de T<sub>RM</sub> [@mackayDevelopmentalPathwayCD103+CD82013]. | **Effet batch** — L'effet batch (ou *batch effect* en anglais) est un terme décrivant l'ensemble des variations techniques (par opposition aux variations biologiques) observées dans les résultats d'une expérience. L'effet batch est particulièrement important dans les données de séquençage, où il existe des algorithmes permettant d'estimer et de retirer l'effet batch. |
+| **fate mapping** — Le fate mapping regroupe un ensemble de techniques permettant de marquer de manière irréversible une cellule. Si le fate mapping est utilisé sur le promoteur d'un gène, alors il peut distinguer les cellules ayant déjà exprimé ce gène, même si elle ne l'exprime plus. | **FTY720 (technique)** — Technique : Le FTY720 est un inhibiteur chimique de S1PR1. S1PR1 permet notamment la sortie des lymphocytes depuis les SLO jusqu'au sang, et son utilisation résulte en un blocage des lymphocytes dans les SLO. Il est notamment utilisé pour créer un environnement où les NLT ne sont constitués que de cellules résidentes (les cellules circulantes étant bloquées dans les SLO), ce qui permet de quantifier l'importance relative de ces deux types de cellules. |
+| **Kaede** — Les souris Kaede sont des souris génétiquement modifiée exprimant une protéine fluorescente. Cette protéine peut être photoconvertie de manière irréversible, passant d'une fluorescence verte à une fluorescence rouge, permettant de distinguer et de suivre des cellules. | **MAGIC** — MAGIC (*Markov Affinity-based Graph Imputation of Cells*) est un algorithme permettant d'imputer l'expression de gènes sur un jeu de donné de scRNA-seq. Il est surtout intéressant car il permet d'estimer le niveau d'expression d'un gène non retrouvé dans une cellule, non pas à cause du fait que celui-ci n'est pas exprimé, mais parce que la profondeur de séquençage de la technologie est trop faible. |
+| **OT-I** — Lymphocyte T CD8<sup>+</sup> clonal spécifique du peptide SIINFEKL de la protéine ovalbumine (OVA). L'ovalbumine n'étant pas une protéine normalement exprimée par l'Homme ou dans les modèles murins, les lymphocytes OT-I sont souvent utilisé en combinaison avec des lignées de cellules tumorales ou des souches de virus modifiée pour exprimer cette protéine, ce qui résulte en un contrôle de l'activation des lymphocytes. | **OT-II** — Lymphocyte T CD4<sup>+</sup> clonal spécifique du peptide OVA<sub>323–339</sub> de la protéine ovalbumine (OVA). L'ovalbumine n'étant pas une protéine normalement exprimée par l'Homme ou dans les modèles murins, les lymphocytes OT-II sont souvent utilisé en combinaison avec des lignées de cellules tumorales ou des souches de virus modifiée pour exprimer cette protéine, ce qui résulte en un contrôle de l'activation des lymphocytes. |
+| **OT-III** — Lymphocyte T CD8<sup>+</sup> clonal spécifique de faible affinité pour le peptide SIINFEKL de la protéine ovalbumine (OVA). L'ovalbumine n'étant pas une protéine normalement exprimée par l'Homme ou dans les modèles murins, les lymphocytes OT-III sont souvent utilisé en combinaison avec des lignées de cellules tumorales ou des souches de virus modifiée pour exprimer cette protéine, ce qui résulte en un contrôle de l'activation des lymphocytes. Dans le cas des lymphocytes OT-III, ils peuvent être utilisés en comparaison avec les lymphocytes OT-I pour comparer l'effet de l'affinité antigénique. | **P14** — Lymphocyte T CD8<sup>+</sup> clonal spécifique pour le peptide gp33 du virus LCMV |
+| **Parabiose** — La parabiose est une technique qui consiste à relier la circulation sanguine par chirurgie. Ce modèle est important dans l'étude des T<sub>RM</sub>, car il permet de valider expérimentalement la résidence des cellules. Par exemple, alors que la proportion de cellules circulantes provenant de l'hôte et du parabiont s'équilibre dans le sang, les T<sub>RM</sub> ne sont pas partagés dans les souris et les organes contenant des T<sub>RM</sub> ont une plus forte proportion de cellules autologues. | **Pseudotime** — Le pseudotime est une valeur pouvant être attribué à chaque cellules d'un jeu de donné de scRNA-seq, qui représente sa position relative dans une trajectoire de différenciation inférée. Une faible valeur indique que la cellule est positionné de façon relativement précoce dans la trajectoire, et inversement. |
+| **RAG** — *Recombination-activating gene* | **Remplacement clonal** — Le remplacement clonal est un concept évoqué pour la première fois par l'équipe de [Yost et al en 2019](<../Notes%20Articles/Articles/Yost_NatMed_2019.md>). Il décrit que le traitement par immunothérapie anti-PD-1 est efficace chez les patients en ayant une action non pas sur les lymphocytes T spécifiques des antigènes tumoraux dans une tumeur avant traitement, mais plutôt en induisant l'apparition d'une nouvelle population de lymphocyte T réactifs absent au départ. |
+| **RNA-seq (bulk et single-cell)** — Le RNA-seq est un ensemble de technologies permettant le séquençage des ARN de cellules, permettant d'obtenir le niveau d'expression d'un nombre important de gènes dans un échantillon. Il est important de distinguer le bulk RNA-seq (séquençage des ARN d'un échantillon, sans distinction des cellules et types cellulaires) et le scRNA-seq (séquençage des ARN de chaque cellule d'un échantillon séparément); seul le scRNA-seq permet d'évaluer l'hétérogénéité d'une population cellulaire sans tri préalable. | **Slingshot** — Slingshot est un package R qui permet l'inférence d'une trajectoire de différenciation des cellules sur un jeu de donné de scRNA-seq. |
+| **Tétramère** — Les tétramères sont des molécules artificielles ayant pour but de vérifier la réactivité antigénique d'un lymphocyte. Les tétramères sont composées de fluorochromes, de molécules de CMH et de peptides. Lorsqu'ils sont mis en contact avec des lymphocytes spécifiques du peptide utilisé, alors une liaison se forme et la cellule est détectable en cytométrie en flux (grâce au fluorochrome). | **transplantation** — La transplantation consiste à transférer un organe ou tissu d'un organisme à un autre. Elle peut être utilisée dans des but variés, mais dans le cadre de l'étude des T<sub>RM</sub>, elle est utilisée pour tester la résidence des lymphocytes. En effet, si un tissu contenant des T<sub>RM</sub> marqués de façon congénique est transplanté dans un autre organisme, alors les cellules résidentes ne recirculent pas en dehors du greffon. |
+| **Trogocytose** — Processus durant lequel le lymphocyte échange une partie de sa membrane avec sa cellule cible. La trogocytose peut être utilisée comme témoin d'une activité sur une cellule, car elle peut résulter en la présence d'une protéine non exprimée par les lymphocytes (mais exprimée par les cellules cibles) sur la surface des lymphocytes. |  |
 
 # Introduction
 
@@ -42,7 +211,7 @@ Les résultats présentés dans cette thèse sont le fruit d'un travail d'équip
 - Bio-informatique : Christian Vulpe et Emilien Laloy
 - Partage des données de Lunaphore : équipe de Sonia Tugues à Zurich
 - Préparation des échantillons pour séquençage : Jean-René Pallandre
-- Ré-analyse des données sur les T<sub>RM</sub> CD4<sup>+</sup> ([Figure 11](<../../III.%20R%C3%A9sultats/Figures/Figure%2011%20%28Additionnelle%29/Figure%2011.md>)) : Antoine El-Kaddissi
+- Ré-analyse des données sur les T<sub>RM</sub> CD4<sup>+</sup> ([Figure 11 (Additionnelle)](<../../III.%20R%C3%A9sultats/Figures/Figure%2011%20%28Additionnelle%29/Figure%2011%20%28Additionnelle%29.md>)) : Antoine El-Kaddissi
 Je remercie également toutes les personnes impliquées directement ou indirectement qui n'apparaissent pas dans cette liste.
 
 ## 1. Mise en place d'une réponse immunitaire mémoire par l'organisme
@@ -1101,7 +1270,7 @@ Les T<sub>RM</sub> sont des cellules hautement fonctionnelles et présentes en f
 <u>Note :</u> La review écrite par [@chenTissueresidentMemoryCells2020] contient une partie très détaillée sur le rôle des T<sub>RM</sub> dans les maladies auto-immunes de la peau, et celle-ci a été largement utilisée dans la rédaction de cette partie.
 
 - **Psoriasis** : Le psoriasis est lié à une inflammation chronique de la peau, qui se manifeste par l'apparition de lésions. Des T<sub>RM</sub> CD8<sup>+</sup> sécrétant de l'IL17 et CD4<sup>+</sup> sécrétant de l'IL22 ont été observés en grande quantité dans ces lésions, suggérant que les T<sub>RM</sub> pourraient avoir un rôle dans cette pathologie [@Cheuk_Immunity_2017] [@chenTissueresidentMemoryCells2020]. Ces cellules persistent aussi après la résolution de la maladie [@Cheuk_Immunity_2017] [@chenTissueresidentMemoryCells2020].
-- **Erythème pigmenté fixe** : Les T<sub>RM</sub> ont un rôle dans les érythèmes pigmentés fixes (*fixed drug reactions* (FDE) en anglais) [@masopustTissueResidentCellsOther2019], une maladie causée par la prise de médicament chez l'homme et qui se manifeste par l'apparition de tâche brunâtre sur la peau, elles-mêmes causées par la destruction de kératinocytes par les T<sub>RM</sub>. En effet, des lymphocytes T mémoires CD8<sup>+</sup> exprimant CD69 et CD103 et produisant de l'IFN-γ, du TNF-α ont été observés dans ces régions [@chenTissueresidentMemoryCells2020].
+- **Erythème pigmenté fixe** : Les T<sub>RM</sub> ont un rôle dans les érythèmes pigmentés fixes (*fixed drug reactions/eruption* (FDE) en anglais) [@masopustTissueResidentCellsOther2019], une maladie causée par la prise de médicament chez l'homme et qui se manifeste par l'apparition de tâche brunâtre sur la peau, elles-mêmes causées par la destruction de kératinocytes par les T<sub>RM</sub>. En effet, des lymphocytes T mémoires CD8<sup>+</sup> exprimant CD69 et CD103 et produisant de l'IFN-γ, du TNF-α ont été observés dans ces régions [@chenTissueresidentMemoryCells2020].
 - **Vitiligo** : Les T<sub>RM</sub> ont aussi été observés dans le vitiligo, où ils présentent un phénotype effecteur hautement actif et détruisent les mélanocytes de la peau, engendrant des plaques blanchâtres [@Malik_SciImmunol_2017], [@Cheuk_Immunity_2017] [@chenTissueresidentMemoryCells2020].
 - **Dermatite atopique** : La dermatite atopique correspond à l'apparition de plaques rouges sur la peau, et entraîne l'activation du système immunitaire. Bien que les clones retrouvés dans et en dehors des lésions sont les mêmes, il a été observé un enrichissement en T<sub>RM</sub> CD69+ capable de production de cytokines dans les lésions [@chenTissueresidentMemoryCells2020].
 - **Dermatite de contact** : La dermatite de contact est caractérisée par l'apparition soudaine d'érythèmes après un contact avec un allergène et est causée par l'activation du système immunitaire. L'intensité de la maladie a été corrélée positivement à l'accumulation de T<sub>RM</sub> IL17<sup>+</sup>IFN-γ<sup>+</sup> dans la peau [@chenTissueresidentMemoryCells2020].
@@ -1578,6 +1747,8 @@ These results suggested that the two subtypes have a distinct cell differentiati
 ## 9. Les T<sub>RM</sub>-like CXCR6<sup>+</sup>PD-1<sup>-</sup> et CXCR6<sup>-</sup>PD-1<sup>+</sup> proviennent de précurseurs circulants distincts
 
 
+<u>Note :</u> Une partie importante des résultats présentés ci-dessous proviennent des travaux réalisés par Léo Carré lors de son stage de M2.
+
 La première partie de ces résultats supplémentaires s'intéresse à l'existence de précurseurs distincts entre les deux populations de T<sub>RM</sub>-like d'intérêt définies dans l'article. En effet, puisque la génération de populations T<sub>RM</sub>-like particulières est associée avec un impact clinique pronostique, nous avons émis l'hypothèse que les populations de T<sub>CIRC</sub> pouvaient varier d'un échantillon à l'autre. Dans cette hypothèse, il pourrait exister certaines populations de T<sub>CIRC</sub> capables de générer préférentiellement des T<sub>RM</sub>-like CXCR6<sup>+</sup>PD-1<sup>-</sup>, tandis qu'une autre donnerai plutôt des T<sub>RM</sub>-like CXCR6<sup>-</sup>PD-1<sup>+</sup>. Ainsi, les proportions de populations en T<sub>RM</sub>-like obtenues pourraient être un reflet des proportions en précurseurs circulants.
 
 Pour vérifier cette hypothèse, nous avons utilisé le même protocole de génération *in vitro* de T<sub>RM</sub>-like à partir de fractions de T<sub>CIRC</sub> triées, et avons étudié les proportions en populations de T<sub>RM</sub>-like obtenues par cytométrie en flux. Dans un premier temps, nous avons investigué des populations de T<sub>CIRC</sub> couramment décrites : les lymphocytes T<sub>Naïfs</sub>, ainsi que les différentes populations de T<sub>CIRCM</sub> ([Figure Additionnelle 1 A-B](<../../III.%20R%C3%A9sultats/Figures/Figure%209%20%28Additionnelle%29/Figure%209%20%28Additionnelle%29.md>)).  Cette expérience a permis de mettre en évidence deux choses : d'abord, les T<sub>Naïfs</sub> sont la population qui génère le moins de T<sub>RM</sub>-like après traitement *in vitro* avec de l'IL-15 et du TGF-β, suivi par la population de lymphocyte T sénescents (les T<sub>EMRA</sub>) ([Figure Additionnelle 1 A](<../../III.%20R%C3%A9sultats/Figures/Figure%209%20%28Additionnelle%29/Figure%209%20%28Additionnelle%29.md>)). Ce résultat semble indiquer que l'expérience individuelle des cellules (ici, absence de reconnaissance antigénique préalable (T<sub>Naïfs</sub>), ou activation fréquente (T<sub>EMRA</sub>)) altère leur capacité à se différencier en T<sub>RM</sub>. De plus, la population de T<sub>Naïf</sub> contribue très peu à la génération des populations de T<sub>RM</sub>-like d'intérêt ([Figure Additionnelle 1 B](<../../III.%20R%C3%A9sultats/Figures/Figure%209%20%28Additionnelle%29/Figure%209%20%28Additionnelle%29.md>)), en accord avec l'expression de CXCR6 et de PD-1 qui est augmentée lorsque les lymphocytes reconnaissent un antigène [@DiPilato_Cell_2021] [@Wein_JExpMed_2019]. Nous avons également pu observer une augmentation de la proportion de T<sub>RM</sub>-like CXCR6<sup>-</sup>PD-1<sup>+</sup> lorsque ceux-ci sont générés à partir de T<sub>EM</sub>, suggérant que les T<sub>EM</sub> sont enrichis en précurseurs ([Figure Additionnelle 1 B](<../../III.%20R%C3%A9sultats/Figures/Figure%209%20%28Additionnelle%29/Figure%209%20%28Additionnelle%29.md>)). Aucune population de T<sub>CIRCM</sub> semble ne générer plus de T<sub>RM</sub>-like CXCR6<sup>+</sup>PD-1<sup>-</sup> ([Figure Additionnelle 1 B](<../../III.%20R%C3%A9sultats/Figures/Figure%209%20%28Additionnelle%29/Figure%209%20%28Additionnelle%29.md>)).
@@ -1589,7 +1760,7 @@ Après avoir obtenu ces résultats, nous avons essayé d'utiliser d'autres marqu
 ![](<III. Résultats/Figures/Figure 9 (Additionnelle)/Figure 9 (Additionnelle).png>)
 *(A-C) Afin de déterminer si une population de T<sub>CIRC</sub> était enrichie en précurseurs capables de générer préférentiellement une population de T<sub>RM</sub>-like, les populations de T<sub>CIRC</sub> ont été triées et les fractions obtenues ont été différenciées* in vitro *en T<sub>RM</sub>-like, puis étudiées par cytométrie en flux. Les tri ont été réalisés avec un trieur FACS, à l'exception du tri CX3CR1 qui a été réalisé avec un kit de billes magnétiques MACS. (A) Proportion de T<sub>RM</sub>-like CD8<sup>+</sup>CD69<sup>+</sup>CD103<sup>+</sup> obtenue à partir des fractions indiquées. (B-C) Proportion des populations de T<sub>RM</sub>-like (définie selon l'expression de CXCR6 et de PD-1) obtenue à partir des fractions indiquées. Les populations de lymphocytes mémoires ont été obtenues en utilisant l'expression de CCR7 et de CD45RA (T<sub>Naïfs</sub> = CD45RA<sup>+</sup>CCR7<sup>+</sup>, T<sub>EM</sub> = CD45RA<sup>-</sup>CCR7<sup>-</sup>, T<sub>CM</sub> = CD45RA<sup>-</sup>CCR7<sup>+</sup>, et T<sub>EMRA</sub> = CD45RA<sup>+</sup>CCR7<sup>-</sup>). Le nombre d'échantillons est le suivant : tri CD45RA/CCR7 (N = 6, 3 expériences indépendantes), tri CD127/KLRG1 (N = 3, 1 expérience indépendante), tri CD28/CCR7 (N = 6, 2 expériences indépendantes), tri CD101/CD127 (N = 4, 2 expériences indépendantes), tri CD57 (N = 6, 2 expériences indépendantes), tri CX3CR1 (N = 5, 2 expériences indépendantes). La figure A est représentée sous la forme médiane ± 95% de l'intervalle de confiance, tandis que les figures B et C sont représentés sous la forme moyenne ± 95% de l'intervalle de confiance.*
 
-## 9. Les T<sub>RM</sub>-like CXCR6<sup>+</sup> peuvent se différencier en CXCR6<sup>-</sup>
+## 10. Les T<sub>RM</sub>-like CXCR6<sup>+</sup> peuvent se différencier en CXCR6<sup>-</sup>
 
 
 Afin d'étudier les relations entre les populations de T<sub>RM</sub>, nous avons cherché à savoir si une des populations pouvait se transdifférencier vers l'autre population. Cette hypothèse fait intervenir un concept important : est-ce que les populations sont le résultat d'une différenciation "terminale" (c'est-à-dire, les deux populations ne peuvent pas se différencier en l'autre car la trajectoire de différenciation est différente, comme les cellules lymphoïdes et myéloïdes par exemple), où est-ce que les populations existent sur un continuum de différenciation (et dans ce cas, l'une population est simplement moins différenciée que l'autre, comme les Tpex par rapport aux T<sub>EX</sub>-term par exemple).
@@ -1601,8 +1772,23 @@ Dans ce but, des populations de T<sub>RM</sub>-like ont été triées, puis ont 
 ![](<III. Résultats/Figures/Figure 10 (Additionnelle)/Figure 10 (Additionnelle).png>)
 *Afin de vérifier si les populations de T<sub>RM</sub>-like étaient capables de trans-différenciation, des T<sub>RM</sub>-like ont été générés puis les populations ont été triées, puis soumises à différents modes d'activation. (A) Représentation schématique de l'expérience réalisée. (B) Proportion de chaque population de T<sub>RM</sub>-like obtenues à la fin de l'expérience, en fonction de la population triée à l'origine et du mode d'activation. Les résultats sont représentés sous la forme moyenne ± 95% de l'intervalle de confiance.*
 
-## Impact des T<sub>RM</sub>-like CD4<sup>+</sup>
+## 11. La génération de T<sub>RM</sub>-like CD4<sup>+</sup> est associé avec une survie sans progression plus longue chez les patients
 
+
+<u>Note :</u> Les résultats suivants proviennent de la réanalyse des expériences précédentes en considérant les lymphocytes T CD3<sup>+</sup>CD8<sup>-</sup> comme des lymphocytes T CD4<sup>+</sup>. La réanalyse depuis les fichiers bruts a été réalisée en totalité par le Dr Antoine El-Kaddissi lors du début de sa thèse de science.
+
+Finalement, après avoir démontré que la génération de sous populations de T<sub>RM</sub> CD8<sup>+</sup> *ex vivo* était associé avec une différence de réponse aux traitements par immunothérapie, nous avons cherché à évaluer si la génération de T<sub>RM</sub>-like CD4<sup>+</sup> pouvait être associée avec un impact clinique similaire. Bien que de nombreux travaux se sont consacrés à l'étude des T<sub>RM</sub> CD8<sup>+</sup> et montrent leur importance dans l'immunosurveillance des cancers, les T<sub>RM</sub> CD4<sup>+</sup> restent encore peu étudiés. Ces derniers sont retrouvés à des localisation anatomiques différentes (comme le derme dans la peau, à la place de l'épiderme pour les CD8<sup>+</sup>) où ils montrent un phénotype de résidence beaucoup moins stricte, une certaine plasticité et une durée de vie plus courte [@Lam_Immunity_2025]. Parmi les caractéristiques notable, les T<sub>RM</sub> CD4<sup>+</sup> expriment peu CD103, et nous avons observé que les T<sub>RM</sub>-like CD4<sup>+</sup> se comportaient de manière similaire (figure 11 A). Ainsi, nous considérerons les T<sub>RM</sub> CD4<sup>+</sup> CD69<sup>+</sup>CD103<sup>-</sup> comme des T<sub>RM</sub> et les comparerons aux lymphocytes non-T<sub>RM</sub> CD69<sup>-</sup>CD103<sup>-</sup> dans le reste de cette figure.
+
+Après génération des T<sub>RM</sub>-like *ex vivo*, nous avons observé qu'une forte proportion de T<sub>RM</sub>-like dans les échantillons était associé à une survie sans progression plus longue dans la cohorte NIPISAFE ([NCT04730544](https://clinicaltrials.gov/study/NCT04730544)) (Figure 11 B. Ce résultat est différent de celui retrouvé dans les lymphocytes T CD8<sup>+</sup>, chez lesquels les patients ne montraient pas de différence de génération de T<sub>RM</sub>-like CD69<sup>+</sup>CD103<sup>+</sup>. Ce résultat suggère que les T<sub>RM</sub> CD4<sup>+</sup> sont distincts des T<sub>RM</sub> CD8<sup>+</sup>, mais aussi que la génération *ex vivo* permet une nouvelle fois de mettre en évidence une caractéristique physiologique retrouvée dans le sang des patients et associé avec leur pronostic clinique. Comme pour les T<sub>RM</sub> CD8<sup>+</sup>, l'expression de CXCR6 permet une nouvelle fois de distinguer une population associée avec une valeur clinique défavorable, bien que ce résultat n'ait pas atteint de significativité statistique (Figure 11 C).
+
+Afin de comprendre ces observations, les résultats des expériences précédentes ont été réanalysés et une caractérisation phénotypique exhaustive a été réalisée. Il a été observé que les T<sub>RM</sub> CD4<sup>+</sup> différaient des non T<sub>RM</sub> sur de nombreux points, notamment l'expression de gènes de résidence (CD49a, CXCR6) et de marqueurs associés à l'activation (CD38, CD7, KLRB1, 2B4) (Figure 11 D et E). De manière intéressante, ceux-ci expriment fortement les cytokines TNF-α et IFN-γ, ainsi que le marqueur de dégranulation CD107a après activation, ce qui semble témoigner d'une activation plus efficace, pouvant conduire à une meilleure efficacité contre des cellules cibles (Figure 11 D et E). Finalement, bien que l'expression de gène associés à la *stemness* soit plus faible (TCF1, CD28, FOXO1, BACH2), la prolifération reste plus importante sur les T<sub>RM</sub>-like par rapport aux non T<sub>RM</sub> et l'expression des ICP est similaire (TIM3, LAG3, CD39) (Figure 11 D et E). Ensemble, ces résultats suggèrent que les T<sub>RM</sub> CD4<sup>+</sup> ont un phénotype plus activé que les non T<sub>RM</sub>, pouvant expliquer la différence de valeur clinique chez les patients avec des fortes proportions de ces cellules.
+
+Dans un dernier temps et puisque nous avons montré que les T<sub>RM</sub> CD8<sup>+</sup> étaient hétérogènes sur l'expression de CXCR6 et de PD-1, nous avons voulu vérifier si cette hétérogénéité était retrouvée sur les T<sub>RM</sub> CD4<sup>+</sup>. L'analyse de la survie sans progression a révélé que, bien que les populations de T<sub>RM</sub> CXCR6<sup>+</sup>PD-1<sup>-</sup> et CXCR6<sup>-</sup>PD-1<sup>+</sup> n'étaient pas associées, une forte proportion de T<sub>RM</sub> CXCR6<sup>+</sup>PD-1<sup>+</sup> était associé à une survie sans progression beaucoup plus courte (avec un cutoff optimal) (Figure 11 F.png). Après caractérisation des 4 sous populations, il a été observé que les T<sub>RM</sub> CXCR6<sup>+</sup>PD-1<sup>+</sup> expriment fortement de nombreux protéines associées avec l'activations (CD226, ICOS, 4-1BB), de cytokines (granzyme B, IL-2, TNF-α) mais aussi de checkpoints inhibiteurs (CD39, LAG3, TIM3, TIGIT) tout en réprimant l'expression de protéines associées avec la *stemness* (CD127, CD62L, TCF1) (Figure 11 G.png). Ainsi, il est possible d'interpréter ces résultats de la façon suivante : la génération d'une forte proportion de T<sub>RM</sub>-like CD4<sup>+</sup> CXCR6<sup>+</sup>PD-1<sup>+</sup> très épuisés pourrait témoigner d'un système immunitaire différencié de façon plus importante et plus facilement épuisable, elle même associée avec une réponse immunitaire antitumorale moins efficace. Cependant, des expériences supplémentaires seront nécessaires pour obtenir une conclusion plus franche.
+
+###### Figure Additionnelle 3 - La génération de T<sub>RM</sub>-like CD4<sup>+</sup> à partir de T<sub>CIRC</sub> est associé avec la survie sans progression des patients
+
+![](<III. Résultats/Figures/Figure 11 (Additionnelle)/Figure 11 (Additionnelle).png>)
+*Afin de vérifier si la génération de T<sub>RM</sub>-like CD4<sup>+</sup> était associé avec le pronostic clinique des patients traités par immunothérapie, les résultats précédents ont été réanalysés en considérant les lymphocytes T CD3<sup>+</sup>CD8<sup>-</sup> comme des lymphocytes T CD4<sup>+</sup>. (A) Dot plot représentatif de l'expression de CD69 et de CD103 sur les lymphocytes T CD4<sub>+</sub> obtenu après différenciation ex vivo en T<sub>RM</sub>-like, mettant en évidence l'absence d'expression de CD103. (B-C) Courbe de Kaplan-Meier représentant la PFS des patients montrant une forte ou une faible proportion (par rapport à la médiane) de T<sub>RM</sub>-like CD4<sup>+</sup> CD69<sup>+</sup>CD103<sup>-</sup> (B) ou de CD4<sup>+</sup> CD69<sup>+</sup>CD103<sup>-</sup>CXCR6<sup>+</sup> (C) sur la cohorte NIPISAFE ([NCT04730544](https://clinicaltrials.gov/study/NCT04730544)). (D) Spider plot représentant le niveau d'expression de la protéine indiqué (axe) par la population indiqué (couleur) sur les T<sub>RM</sub>-like provenant de patients atteints de cancer, par cytométrie en flux. (E) Lollipop plot représentant le delta d'expression entre les T<sub>RM</sub>-like CD4<sup>+</sup> CD69<sup>+</sup>CD103<sup>-</sup> et les CD4<sup>+</sup> CD69<sup>-</sup>CD103<sup>-</sup> par rapport au marqueur indiqué. Les échantillons sont les mêmes que sur le panel D ( p < 0.0001 = \*\*\*\* , p < 0.0001 = \*\*\* , p < 0.0001 = \*\* , p < 0.0001 = \* ). (F) Courbe de Kaplan-Meier représentant la PFS des patients montrant une forte ou une faible proportion (par rapport à la médiane) de T<sub>RM</sub>-like CD4<sup>+</sup> CD69<sup>+</sup>CD103<sup>+</sup> CXCR6<sup>+</sup>PD-1<sup>+</sup> (en haut à gauche), CXCR6<sup>-</sup>PD-1<sup>+</sup> (en haut à droite), CXCR6<sup>-</sup>PD-1<sup>+</sup> (en bas à gauche) ou CXCR6<sup>-</sup>PD-1<sup>-</sup> (en bas à droite) sur la cohorte NIPISAFE ([NCT04730544](https://clinicaltrials.gov/study/NCT04730544)). (G) Heatmap récapitulant le niveau d'expression des protéines indiquées par cytométrie en flux. La couleur représente la différence d'expression relative (z-score) entre les sous populations, tandis que les chiffres représentent le pourcentage d'expression médian. La significativité des résultats a été obtenue en utilisant un test de Wilcoxon (D-E) ou un test de log-rank (pour les courbes de Kaplan-Meier, B-C et F). Le nombre d'échantillons est de 54 pour la cohorte NIPISAFE (B-C, F) et de 1 à 77 (selon le marqueur, nombre exact disponible sur le panel D) pour les panels D-E et G. Le panel D est représentée sous la forme médiane, le panel E sous la forme de la différence de médiane, et le panel G sous la forme z-score (couleur) et médiane (chiffre dans chaque case).*
 
 ## Supplementary data
 
@@ -1739,7 +1925,7 @@ D'abord, il est important de noter que, bien que les T<sub>RM</sub>-like exprime
 
 Le deuxième point correspond au niveau de transposabilité de ces résultats, obtenus à partir de T<sub>RM</sub>-like générés *ex vivo*, à des T<sub>RM</sub> infiltrant la tumeur. Autrement dit, est-ce que le fait que les T<sub>RM</sub>-like CXCR6<sup>+</sup>PD-1<sup>-</sup> générés *ex vivo* expriment plus de protéines associées à l'épuisement permet de montrer que les T<sub>RM</sub> CXCR6<sup>+</sup>PD-1<sup>-</sup> intra-tumoraux sont aussi épuisés ? Ce point sera discuté plus en détail dans la [partie suivante](<../../IV.%20Discussion/3.%20Hypoth%C3%A8ses%20TRM-like.md#3.1-la-g%C3%A9n%C3%A9ration-de-t%3Csub%3Erm%3C%2Fsub%3E-like-refl%C3%A8te-la-diff%C3%A9rentiation-%2Ain-vivo%2A-des-t%3Csub%3Erm%3C%2Fsub%3E-dans-les-tumeurs>).
 
-Finalement, il est possible que l'expression de CXCR6 et de PD-1 soit modifiée par l'activation. Ainsi, les T<sub>RM</sub> CXCR6<sup>-</sup>PD-1<sup>+</sup> observés à la fin de l'expérience ne sont peut-être pas les mêmes cellules qu'au départ. Lorsque des populations de T<sub>RM</sub> ont été triées et réactivées, nous avons observé que T<sub>RM</sub> CXCR6<sup>+</sup>PD-1<sup>-</sup> pouvaient se différencier en T<sub>RM</sub> CXCR6<sup>-</sup>PD-1<sup>+</sup> (voir [Figure 10](<../../III.%20R%C3%A9sultats/Figures/Figure%2010%20%28Additionnelle%29/Figure%2010.md>)). En suivant ce résultat, il est possible que les T<sub>RM</sub> CXCR6<sup>+</sup>PD-1<sup>-</sup> capables de proliférer et d'exprimer Ki67 ou CD107a se transdifférencient en T<sub>RM</sub> CXCR6<sup>-</sup>PD-1<sup>+</sup> au cours du processus, ce qui biaise les proportions finales.
+Finalement, il est possible que l'expression de CXCR6 et de PD-1 soit modifiée par l'activation. Ainsi, les T<sub>RM</sub> CXCR6<sup>-</sup>PD-1<sup>+</sup> observés à la fin de l'expérience ne sont peut-être pas les mêmes cellules qu'au départ. Lorsque des populations de T<sub>RM</sub> ont été triées et réactivées, nous avons observé que T<sub>RM</sub> CXCR6<sup>+</sup>PD-1<sup>-</sup> pouvaient se différencier en T<sub>RM</sub> CXCR6<sup>-</sup>PD-1<sup>+</sup> (voir [Figure 10](<../../.trash/Figure%2010.md>)). En suivant ce résultat, il est possible que les T<sub>RM</sub> CXCR6<sup>+</sup>PD-1<sup>-</sup> capables de proliférer et d'exprimer Ki67 ou CD107a se transdifférencient en T<sub>RM</sub> CXCR6<sup>-</sup>PD-1<sup>+</sup> au cours du processus, ce qui biaise les proportions finales.
 
 #### 2.1.3 Différence de sensibilité à l'inhibition
 
