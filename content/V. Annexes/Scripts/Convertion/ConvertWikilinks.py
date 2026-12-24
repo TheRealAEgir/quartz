@@ -11,8 +11,8 @@ parser = argparse.ArgumentParser()
 
 parser.add_argument("--vault", required=True)
 parser.add_argument("--source", default="1_Categories")
-parser.add_argument("--output", default="Output")
-parser.add_argument("--definitions", default="Output")
+parser.add_argument("--output", default="Dictionnaire")
+parser.add_argument("--definitions", default="V. Annexes/Dictionnaire")
 
 args = parser.parse_args()
 

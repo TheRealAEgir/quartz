@@ -212,7 +212,7 @@ def apply_replacements(
         escaped = re.escape(original)
 
         pattern = re.compile(
-            rf"(?:(?<=^)|(?<=[{BOUNDARIES}]))"
+            rf"(^|[{BOUNDARIES}])"
             rf"({escaped})"
             rf"(?=$|[{BOUNDARIES}])"
         )
@@ -227,7 +227,7 @@ def apply_replacements(
         count = len(matches)
 
         text = pattern.sub(
-            replacement,
+            lambda m: m.group(1) + replacement,
             text
         )
 

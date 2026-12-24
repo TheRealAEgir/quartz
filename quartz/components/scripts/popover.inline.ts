@@ -56,7 +56,7 @@ async function mouseEnterHandler(
 
   const isOutputNote =
     linkPath.includes(
-      "/v.-annexes/abréviations/",
+      "/v.-annexes/dictionnaire/",
     )
 
   const isArticleNote =
