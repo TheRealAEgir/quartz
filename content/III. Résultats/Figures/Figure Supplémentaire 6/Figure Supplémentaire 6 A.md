@@ -1,0 +1,3 @@
+###### Supplementary Figure 6 : CXCR6-PD-1+ TRM-like show a distinct cell-cell communication profile
+![](III.%20Résultats/Figures/Figure%20Supplémentaire%206/Figure%20Supplémentaire%206%20A.png)
+*The package [[CellChat]] was used to infer the cell-cell communication network in the dataset from Kang et al. Scatter plot showing the relative incoming and outcoming interaction strengths for each cell type. See also [[III. Résultats/Figures/Figure 6/Figure 6|Figure 6]].*

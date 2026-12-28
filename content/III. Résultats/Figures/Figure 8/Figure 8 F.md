@@ -1,0 +1,3 @@
+###### Figure 8 : Differentiation of [[TRM]] subtypes can be modulated by environmental signals
+![](III.%20Résultats/Figures/Figure%208/Figure%208%20F.png)
+*TRM-like cells were obtained from magnetic enriched ([[MACS]]) CD8+ T cells with or without the addition of IFN-β or calcipotriol at the beginning (D0) of the ex vivo differentiation experiment. Matched D0 samples and untreated TRM-like cells (labelled as IL15_TGFb), or treated TRM-like cells were then subjected to bulk [[RNA-seq]]. To compare the transcriptomes of IFN-β/calcipotriol treated TRM-like to that of CXCR6+PD-1- or CXCR6-PD-1+ TRM-like, gene signatures were derived from the [[DEG]] of the experiment shown in figure 5, and [[GSEA]] were performed. Data are pooled from 3 healthy donors from one experiment.*

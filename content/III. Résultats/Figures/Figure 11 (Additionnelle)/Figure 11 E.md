@@ -1,0 +1,3 @@
+###### Figure Additionnelle 3 - La génération de T<sub>RM</sub>-like CD4<sup>+</sup> à partir de T<sub>CIRC</sub> est associé avec la survie sans progression des patients
+![](III.%20Résultats/Figures/Figure%2011%20(Additionnelle)/Figure%2011%20E.png)
+*Lollipop plot représentant le delta d'expression médian entre les TRM-like CD4+ CD69+CD103- et les CD4+ CD69-CD103- par rapport au marqueur indiqué. Les échantillons sont les mêmes que sur le panel D (p < 0.0001 = \*\*\*\* , p < 0.001 = \*\*\* , p < 0.01 = \*\* , p < 0.05 = \* ). La significativité des résultats a été obtenue en utilisant un test de Wilcoxon. Le nombre d'échantillons est de 1 à 77 (selon le marqueur, nombre exact disponible sur le panel D).*

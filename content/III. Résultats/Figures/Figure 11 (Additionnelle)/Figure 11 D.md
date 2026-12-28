@@ -1,0 +1,3 @@
+###### Figure Additionnelle 3 - La génération de T<sub>RM</sub>-like CD4<sup>+</sup> à partir de T<sub>CIRC</sub> est associé avec la survie sans progression des patients
+![](III.%20Résultats/Figures/Figure%2011%20(Additionnelle)/Figure%2011%20D.png)
+*Spider plot représentant le niveau d'expression de la protéine indiqué (axe) par la population indiqué (couleur, médiane d'expression) sur les TRM-like provenant de patients atteints de cancer, par cytométrie en flux. La significativité des résultats a été obtenue en utilisant un test de Wilcoxon (D-E). Le nombre d'échantillons est de 1 à 77 (selon le marqueur, nombre exact disponible sur la figure)*

@@ -25,18 +25,26 @@
 - Les T<sub>eff</sub> sont une population de lymphocytes dont la fonction est l'élimination du danger. Ils sont générés après le priming d'un Tnaif, et sont éliminés après la résolution de l'inflammation.
 # T<sub>CIRC</sub>
 - Lymphocyte T circulant
+- Les lymphocytes T circulant sont, par opposition aux lymphocytes T résidents, circulant. Ils sont retrouvés au niveau de la circulation sanguine et lymphatique, ainsi que dans les SLO.
 # T<sub>CIRCM</sub>
 - Lymphocyte T circulant mémoire
+- Les lymphocytes T circulant sont, par opposition aux lymphocytes T résidents, circulant. Ils sont retrouvés au niveau de la circulation sanguine et lymphatique, ainsi que dans les SLO.
 # T<sub>reg</sub>
-- Lymphocyte T REGulateur
+- Lymphocyte T régulateur
+- Les lymphocytes T régulateurs sont une population de lymphocyte T dont l'action principale est immunosuppresive. Ils jouent un rôle important dans la protection de l'organisme contre les dégâts provoqués par le système immunitaire (et ainsi permettent d'éviter les maladies auto-immunes), le retour à l'homéostasie après l'élimination du danger, mais aussi dans certains contextes non-immunitaires comme la réparation tissulaire (et notamment musculaire).
 # T<sub>EX</sub>
-- Lymphocyte T épuisé (*EXhausted T cell* en anglais)
+- Lymphocyte T épuisé (*exhausted T cell* en anglais)
+- Les lymphocytes T épuisés sont une population de lymphocyte T retrouvée dans un contexte d'activation chronique, provoquant une diminution de leurs fonction.
 # T<sub>PEX</sub>
 - Lymphocyte T progéniteur épuisé (*Progenitor EXhausted T cell* en anglais)
+- Les Tpex sont une sous population de Tex. Ils correspondent à un état d'épuisement précoce et surtout réversible, par opposition aux Tex-term dont l'état d'épuisement est final et irréversible.
+- Les Tpex sont une population de cellule particulièrement étudiée ces dernières années car elle semble directement impliquée dans la réponse et l'efficacité des traitements par immunothérapie anti-PD-1.
 # T<sub>EX-TERM</sub>
 - Lymphocyte T épuisé de façon terminale (*Terminally EXhausted T cell* en anglais)
+- Les Tex-term sont une sous population de Tex. Ils correspondent à un état d'épuisement final et irréversible, par opposition aux Tpex dont l'état d'épuisement est précoce et réversible.
 # T<sub>mem</sub>
 - Lymphocyte T mémoire
+- Les lymphocytes T mémoires sont une population de lymphocyte T généré après l'élimination d'un danger par l'organisme. Du fait de leur survie prolongée, ces cellules permettent une protection à long terme de l'organisme contre les dangers déjà rencontrés.
 # DC
 - Cellule Dendritique (*Dendritic Cell* en anglais)
 # DC3
@@ -64,23 +72,31 @@
 - Les IELs sont des lymphocytes T particuliers retrouvés en grande quantité dans l'épithélium de l'intestin, où ils présentent un phénotype de résidence et d'activation. Ils participent notamment à la gestion du microbiote. Ils sont aussi enrichi en lymphocytes T invariants ou pseudo invariants par rapport aux autres compartiments.
 # MAIT
 - Lymphocyte T invariant associé aux muqueuses (*Mucosal Invariant Associated T cell* en anglais)
+- Les MAIT sont une population de lymphocyte T invariants impliqués dans des contextes variés, notamment anti-microbiens.
 # Tγδ
 - Lymphocyte Tγδ
 - Les lymphocytes Tγδ sont des lymphocytes T semi invariants avec une combinaison des chaines γ et δ à la place des chaînes α et β du TCR dans les lymphocytes T conventionnels. Ils sont notamment impliqués dans la reconnaissance d'antigènes lipidiques.
 # TFH
 - Lymphocyte T folliculaire helper (*Follicular Helper T cell* en anglais)
+- Les TFH sont une population de lymphocyte T CD4+ retrouvée dans les SLO et qui participent à la maturation des lymphocytes B.
 # TH1
 - Lymphocyte T helper 1 (*Type 1 Helper T cell* en anglais)
+- Les lymphocytes TH1 correspondent à une polarisation des lymphocytes T CD4+, facilitant la réponse immunitaire de type 1.
 # TH2
 - Lymphocyte T helper 2 (*Type 2 Helper T cell* en anglais)
+- Les lymphocytes TH2 correspondent à une polarisation des lymphocytes T CD4+, facilitant la réponse immunitaire de type 2.
 # TH17
 - Lymphocyte T helper 17 (*Type 17 Helper T cell* en anglais)
+- Les lymphocytes TH17 correspondent à une polarisation des lymphocytes T CD4+, facilitant la réponse immunitaire de type 3/17.
 # Tc17
 - Lymphocyte T cytotoxic 17 (*Type 17 cytotoxic T cell* en anglais)
+- Les lymphocytes T<sub>C17</sub> correspondent à une polarisation des lymphocytes T CD8+, facilitant la réponse immunitaire de type 3/17.
 # TIL
 - Lymphocyte T infiltrant la tumeur (*Tumor Infiltrating Lymphocyte* en anglais)
 # TLS
 - Structure lymphoïde tertiaire (*Tertiary Lymphoid Structure* en anglais)
+- Les TLS sont des structures particulières ressemblants les SLO, retrouvées généralement au site d'inflammation, qui pourrait permettre la maturation de cellules immunitaires (dont les lymphocytes B).
+- La présence de TLS dans les tumeurs a été associée avec un impact clinique particulièrement favorable.
 # TME
 - Microenvironnement tumoral (*Tumor Micro-Environnement* en anglais)
 # TCR
@@ -228,14 +244,14 @@
 # scRNA-seq
 - Séquençage des ARN à l'échelle de la cellule unique (*Single-Cell RNA sequencing* en anglais)
 # scRNA-TCR-seq
-- Séquençage des ARN et des TCR à l'échelle de la cellule unique (*Single-Cell RNA sequencing* en anglais)
+- Séquençage des ARN et des TCR à l'échelle de la cellule unique (*Single-Cell RNA sequencing and TCR sequencing* en anglais)
 # TCGA
 - *The Cancer Genome Atlas*
 - TCGA est un projet visant à rendre publique l'accès à des bases de séquençage d'échantillons provenant de cancers, dans le but de faciliter et d'accélérer la recherche scientifique.
 # CRISPR
 - Technique de biologie moléculaire permettant l'édition du génome (*Clustered Regularly Interspaced Short Palindromic Repeats* en anglais). Aussi appelée CRISPR-Cas ou CRISPR-Cas9 (pour la variante la plus commune).
 # KO
--  Déplétion d'un gène (*Knock-Out* en anglais)
+- Déplétion d'un gène (*Knock-Out* en anglais)
 # WT
 - Type sauvage (*Wild-Type* en anglais)
 # OE

@@ -1,0 +1,3 @@
+###### Figure 5 : CXCR6-PD1+ TRM-like retain phenotypical and transcriptional stemness-associated features
+![](III.%20Résultats/Figures/Figure%205/Figure%205%20D.png)
+*TRM-like cells were differentiated from samples from cancer patients. Expression of the indicated protein was assessed by flow cytometry. Proportion of TCF1+TOX- or TCF1-TOX+ among the different TRM-like subtypes. Data are pooled from 11 patients across 2-3 independent experiments. Statistical significance was calculated using the paired Wilcoxon test. Bars represent medians, error bars represent the 95% [[CI]], and symbols represent individual patients. See also [[Figure Supplémentaire 3|Supplementary Figure 3]] for corresponding results obtained with healthy donors.*

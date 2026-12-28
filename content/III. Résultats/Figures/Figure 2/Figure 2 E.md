@@ -1,0 +1,3 @@
+###### Figure 2 : T<sub>CIRC</sub> can be differentiated into T<sub>RM</sub>-like *ex vivo*
+![](III.%20Résultats/Figures/Figure%202/Figure%202%20E.png)
+*Similar experiment as before was performed on magnetically enriched ([[MACS]]) CD8+ T cells, and paired day 0 (D0) and day 7 (D7) TRM-like cells were subjected to bulk [[RNA-seq]]. To evaluate the transcriptomic resemblance of TRM-like cells to TILs [[TRM]] cells, DEGs between D0 and D7 TRM-like cells were computed and [[GSEA]] were performed against the [[TRM]] gene signature from [[Savas_NatMed_2018]]. Data are from 3 healthy donors from one experiment.*

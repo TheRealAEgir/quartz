@@ -1,0 +1,3 @@
+###### Figure 5 : CXCR6-PD1+ TRM-like retain phenotypical and transcriptional stemness-associated features
+![](III.%20Résultats/Figures/Figure%205/Figure%205%20A.png)
+*TRM-like cells were differentiated from samples from healthy donors. CXCR6-PD1+ and CXCR6+PD1- TRM-like were then FACS-sorted and subjected to bulk [[RNA-seq]]. Heatmap representation of all significantly differentially expressed genes (absolute log2 fold change > 1 and adjusted p value < 0.05), with labels corresponding to genes of interest. Data are pooled from 3 healthy donors from one experiment.*

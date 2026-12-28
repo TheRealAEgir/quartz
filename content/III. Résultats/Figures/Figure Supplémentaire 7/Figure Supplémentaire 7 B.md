@@ -1,0 +1,3 @@
+###### Supplementary Figure 7 : Cues showing the existence of [[TRM]] subtypes precursors
+![](III.%20Résultats/Figures/Figure%20Supplémentaire%207/Figure%20Supplémentaire%207%20B.png)
+*UMAP representation highlighting (in red) the cells sharing a [[CDR3]] sequence with any CXCR6-PD-1+ (left) or CXCR6+PD-1- (right) [[TRM]] cells across all blood samples (top), or sharing with post-ICB treatment tumor CXCR6-PD-1+ or CXCR6+PD-1- [[TRM]] with pre-treatment blood samples (bottom).*
