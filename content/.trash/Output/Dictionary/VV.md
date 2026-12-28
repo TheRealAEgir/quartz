@@ -1,3 +1,0 @@
-# VV (Virus)
-
-- Vaccinia virus

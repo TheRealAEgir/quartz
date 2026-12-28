@@ -1,3 +1,0 @@
-###### Figure 4 : CXCR6-PD1- TRM-like exhibit higher effector functions, cytotoxicity and activation status
-![](III.%20Résultats/Figures/Figure%204/Figure%204%20D.png)
-*Dot plot showing the cell-surface expression of [[CD107a]] on CXCR6+PD-1- (left) or CXCR6-PD-1+ TRM-like subtypes from a representative sample. See also [[Figure Supplémentaire 2|Supplementary Figure 2]] for corresponding results obtained with healthy donors.*

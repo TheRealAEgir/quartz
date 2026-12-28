@@ -1,3 +1,0 @@
-###### Figure 2 : T<sub>CIRC</sub> can be differentiated into T<sub>RM</sub>-like *ex vivo*
-![](III.%20Résultats/Figures/Figure%202/Figure%202%20D.png)
-*Comparison of the expression of proteins associated with the [[TRM]] phenotype, in the ex vivo derived CD69+CD103+, CD69+CD103- and CD69-CD103- populations. Data are pooled from 7-19 patients across 2-3 independent experiments. Statistical significance was calculated using the paired Friedman test with Dunn's multiple-comparisons. Bars represent medians, error bars represent the 95% [[CI]], and symbols represent individual patients.*

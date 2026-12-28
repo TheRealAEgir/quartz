@@ -1,3 +1,0 @@
-###### Figure 5 : CXCR6-PD1+ TRM-like retain phenotypical and transcriptional stemness-associated features
-![](III.%20Résultats/Figures/Figure%205/Figure%205%20B.png)
-*TRM-like cells were differentiated from samples from cancer patients. Expression of the indicated protein was assessed by flow cytometry. Expression of exhaustion- or stemness-associated markers on TRM-like subtypes at steady state. Data are pooled from 5-12 patients across 2-3 independent experiments. Statistical significance was calculated using the paired Wilcoxon test. Bars represent medians, error bars represent the 95% [[CI]], and symbols represent individual patients. See also [[Figure Supplémentaire 3|Supplementary Figure 3]] for corresponding results obtained with healthy donors.*

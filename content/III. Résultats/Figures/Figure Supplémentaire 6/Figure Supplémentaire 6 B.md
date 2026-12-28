@@ -1,3 +1,0 @@
-###### Supplementary Figure 6 : CXCR6-PD-1+ TRM-like show a distinct cell-cell communication profile
-![](III.%20Résultats/Figures/Figure%20Supplémentaire%206/Figure%20Supplémentaire%206%20B.png)
-*The package [[CellChat]] was used to infer the cell-cell communication network in the dataset from Kang et al. Chord chart showing the relative number (left) and interaction weight (right) of the CXCR6+PD-1- or CXCR6-PD-1+ [[TRM]] cells and the other cell types. The heatmap at the bottom represents the difference (CXCR6-PD-1+ - CXCR6+PD-1-) in relative number/weight of each indicated interaction. See also [[III. Résultats/Figures/Figure 6/Figure 6|Figure 6]].*

@@ -1,3 +1,0 @@
-###### Figure 3 : Differentiation of [[TCIRC]] into TRM-like subtypes is associated with immune-checkpoint blockade response
-![](III.%20Résultats/Figures/Figure%203/Figure%203%20H.png)
-*Kaplan-Meier curves of progression-free survival ([[PFS]], left) and overall survival ([[OS]], right) in patients with high of low proportions (median cutoff) of CXCR6-PD-1+ (top) and CXCR6+PD-1- (bottom) TRM-like subtypes on the non-ICB-treated control CRC-02 cohort ([NCT02817178](https://clinicaltrials.gov/study/NCT02817178)). Data are representative of 44 patients (control cohort = CRC-02). Displayed p-value were calculated with the log-rank test (Kaplan-Meier curves). See also [[Figure Supplémentaire 1|Supplementary Figure 1]].*

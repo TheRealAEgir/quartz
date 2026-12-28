@@ -1,3 +1,0 @@
-###### Figure 4 : CXCR6-PD1- TRM-like exhibit higher effector functions, cytotoxicity and activation status
-![](III.%20Résultats/Figures/Figure%204/Figure%204%20A.png)
-*TRM-like were differentiated from samples from cancer patients and activated to measure cytokine production by flow cytometry (see methods). Expression of intracellular IFN-γ, TNF-α and [[IL-2]] on TRM-like subtypes. Data are pooled from 16 patients from at least two independent experiments. Statistical significance was calculated using the paired Wilcoxon test. Bars represent medians, error bars represent the 95% confidence interval ([[CI]]), and symbols represent individual patients. See also [[Figure Supplémentaire 2|Supplementary Figure 2]] for corresponding results obtained with healthy donors.*

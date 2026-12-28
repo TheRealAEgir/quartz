@@ -1,3 +1,0 @@
-###### Figure 5 : CXCR6-PD1+ TRM-like retain phenotypical and transcriptional stemness-associated features
-![](III.%20Résultats/Figures/Figure%205/Figure%205%20H.png)
-*TRM-like cells were differentiated from samples from cancer patients. Expression of the indicated protein was assessed by flow cytometry. Expression of the proliferation biomarker Ki-67 in TRM-like subtypes in spheroid experiment with Colo205 (left) of HCT116 (right) cell lines after a 16 hours activation using solitomab and with indicated effector-to-target (E:T) ratios. Data are pooled from 4 patients from one experiment. Statistical significance was calculated using the paired Wilcoxon test. Bars represent medians, error bars represent the 95% [[CI]], and symbols represent individual patients.*

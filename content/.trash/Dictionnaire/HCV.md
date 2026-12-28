@@ -1,3 +1,0 @@
-# HCV
-
-- Hepatitis C Virus

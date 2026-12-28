@@ -1,3 +1,0 @@
-# ARNm
-
-- Acide RiboNucléotidique messager

@@ -1,3 +1,0 @@
-# ARN
-
-- Acide RiboNucléotidique
