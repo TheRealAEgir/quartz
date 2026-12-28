@@ -1,0 +1,3 @@
+###### Figure 8 : Differentiation of [[TRM]] subtypes can be modulated by environmental signals
+![](III.%20Résultats/Figures/Figure%208/Figure%208%20D.png)
+*Proportion of CXCR6+PD-1- (left) and CXCR6-PD-1+ (right) TRM-like cells obtained after the addition of IFN-β (top) or calcipotriol (bottom) at the start of the differentiation protocol. Data are pooled from 12-17 healthy donors from at least three independent experiments. Statistical significance was calculated using the Wilcoxon test. Bars represent medians, error bars represent 95% [[CI]] and symbols represent individual samples.*

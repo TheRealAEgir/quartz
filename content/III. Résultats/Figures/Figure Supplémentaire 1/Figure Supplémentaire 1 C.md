@@ -1,0 +1,3 @@
+###### Supplementary figure 1 : Differentiation of [[TCIRC]] into CXCR6-PD-1+ TRM-like subtypes is associated with better clinical outcome in the NIPISAFE cohort
+![](III.%20Résultats/Figures/Figure%20Supplémentaire%201/Figure%20Supplémentaire%201%20C.png)
+*Blood samples from colorectal cancer patients enrolled in the NIPISAFE cohort ([NCT04730544](https://clinicaltrials.gov/study/NCT04730544)) were differentiated ex vivo into TRM-like. Kaplan-Meier curves of progression-free survival ([[PFS]]) of patients with high of low proportions (median cutoff) of CXCR6-PD-1+ (top) CXCR6+PD-1- (bottom) TRM-like subtypes in the NIPISAFE cohort. Data are from 56 patients.*

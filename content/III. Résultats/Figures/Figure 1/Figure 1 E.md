@@ -1,0 +1,3 @@
+###### Figure 1 : Treatment recurrence is associated with higher expression of [[CXCR6]] on CD69+CD103+CD8+ [[TRM]] TILs in colorectal cancer patients with liver metastases.
+![](III.%20Résultats/Figures/Figure%201/Figure%201%20E.png)
+*Tumor infiltrating lymphocytes (TILs) were isolated from liver metastases of colorectal cancer patients and analyzed by flow cytometry. Comparison of [[CXCR6]] expression in patients with or without recurrence after treatment. Data are from 19 patients. Statistical significance was calculated using the unpaired Mann-Whitney test. Bars represent medians, error bars represent the 95% confidence interval ([[CI]]), and symbols represent individual patients.*

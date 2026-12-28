@@ -1,0 +1,3 @@
+###### Figure 3 : Differentiation of [[TCIRC]] into TRM-like subtypes is associated with immune-checkpoint blockade response
+![](III.%20Résultats/Figures/Figure%203/Figure%203%20F.png)
+*Proportion of the TRM-like subtypes proportions in the NIPICOL and NEONIPIGA cohorts. Data are representative of 40 patients (cohort 1 = NIPICOL, [NCT03350126](https://clinicaltrials.gov/study/NCT03350126)) or 28 patients (cohort 2 = NEONIPIGA, [NCT04006262](https://clinicaltrials.gov/study/NCT04006262)). Stacked bars segments represent means. See also [[Figure Supplémentaire 1|Supplementary Figure 1]].*

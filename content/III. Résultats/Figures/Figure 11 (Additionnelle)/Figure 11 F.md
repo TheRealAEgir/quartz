@@ -1,0 +1,3 @@
+###### Figure Additionnelle 3 - La génération de T<sub>RM</sub>-like CD4<sup>+</sup> à partir de T<sub>CIRC</sub> est associé avec la survie sans progression des patients
+![](III.%20Résultats/Figures/Figure%2011%20(Additionnelle)/Figure%2011%20F.png)
+*Courbe de Kaplan-Meier représentant la [[PFS]] des patients montrant une forte ou une faible proportion (par rapport à la médiane) de TRM-like CD4+ CD69+CD103+ CXCR6+PD-1+ (en haut à gauche), CXCR6<sup>+</sup>PD-1- (en haut à droite), CXCR6-PD-1+ (en bas à gauche) ou CXCR6-PD-1- (en bas à droite) sur la cohorte NIPISAFE ([NCT04730544](https://clinicaltrials.gov/study/NCT04730544)). La significativité des résultats a été obtenue en utilisant un test de log-rank . Le nombre d'échantillons est de 54 pour la cohorte NIPISAFE.*

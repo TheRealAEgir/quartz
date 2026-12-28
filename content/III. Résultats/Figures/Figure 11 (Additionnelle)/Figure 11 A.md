@@ -1,0 +1,3 @@
+###### Figure Additionnelle 3 - La génération de T<sub>RM</sub>-like CD4<sup>+</sup> à partir de T<sub>CIRC</sub> est associé avec la survie sans progression des patients
+![](III.%20Résultats/Figures/Figure%2011%20(Additionnelle)/Figure%2011%20A.png)
+*Dot plot représentatif de l'expression de [[CD69]] et de [[CD103]] sur les lymphocytes T CD4+ obtenu après différenciation ex vivo en TRM-like, mettant en évidence l'absence d'expression de [[CD103]].*

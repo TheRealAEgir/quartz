@@ -1,0 +1,3 @@
+###### Figure 5 : CXCR6-PD1+ TRM-like retain phenotypical and transcriptional stemness-associated features
+![](III.%20Résultats/Figures/Figure%205/Figure%205%20F.png)
+*TRM-like cells were differentiated from samples from cancer patients. Expression of the proliferation biomarker [[Ki67]] in TRM-like subtypes in a kinetic manner, by flow cytometry. Data are pooled from 5-12 patients across 2-3 independent experiments. Statistical significance was calculated using the paired Friedman test with Dunn's multiple-comparison. Bars and kinetic curves symbols represent medians, error bars represent the 95% [[CI]], and symbols represent individual patients. See also [[Figure Supplémentaire 3|Supplementary Figure 3]] for corresponding results obtained with healthy donors.*

@@ -1,0 +1,3 @@
+###### Figure 3 : Differentiation of [[TCIRC]] into TRM-like subtypes is associated with immune-checkpoint blockade response
+![](III.%20Résultats/Figures/Figure%203/Figure%203%20E.png)
+*Comparison of the TRM-like subtypes proportions (defined on [[CXCR6]] and/or [[PD-1]] expression) between responders and non-responders’ patients on the NIPICOL cohort. Data are representative of 40 patients (cohort 1 = NIPICOL, [NCT03350126](https://clinicaltrials.gov/study/NCT03350126)). Displayed p-value were calculated with the unpaired Mann-Whitney test. Bars represent medians, error bars represent the 95% [[CI]], stacked bars segments represent means, and symbols represent individual patients. See also [[Figure Supplémentaire 1|Supplementary Figure 1]].*

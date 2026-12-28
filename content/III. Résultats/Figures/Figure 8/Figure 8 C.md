@@ -1,0 +1,3 @@
+###### Figure 8 : Differentiation of [[TRM]] subtypes can be modulated by environmental signals
+![](III.%20Résultats/Figures/Figure%208/Figure%208%20C.png)
+*Venn diagram showing the overlap between upregulated DEGs (adjusted p-value < 0.05 and log2 fold change > 1) between the D0 vs exhausted T cells comparison and the D0 vs exhausted TRM-like comparison, highlighting [[VDR]] among the DEGs. Data are pooled from 3 patients from one experiment.*

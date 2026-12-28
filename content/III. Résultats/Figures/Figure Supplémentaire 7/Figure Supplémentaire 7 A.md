@@ -1,0 +1,3 @@
+###### Supplementary Figure 7 : Cues showing the existence of [[TRM]] subtypes precursors
+![](III.%20Résultats/Figures/Figure%20Supplémentaire%207/Figure%20Supplémentaire%207%20A.png)
+*Pseudotime trajectories were inferred in the dataset from Chen et al, using the [[Slingshot]] R package on a diffusion map obtained with the Destiny R package, on all CD8+ T cells infiltrating the tumors, excluding invariant T cells. Three-dimensional representation of the first 3 diffusion component of the [[scRNA-seq]] data, showing the two pseudotime transcriptional trajectories involving [[TRM]] subtypes inferred with [[Slingshot]].*

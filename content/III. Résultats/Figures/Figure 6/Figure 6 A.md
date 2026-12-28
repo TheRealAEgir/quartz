@@ -1,0 +1,3 @@
+###### Figure 6 : Intra-tumoral CXCR6-PD1+ TRM-like are more abundant in [[ICB]] responsive patients and display tumor reactivity
+![](III.%20Résultats/Figures/Figure%206/Figure%206%20A.png)
+*Publicly accessible [[scRNA-seq]] datasets were retrieved from (Zenodo : DOI:10.5281/zenodo.10651059) (Kang et al.) and re-analyzed (see [[Matériel et méthodes|methods]]). [[TRM]] subtypes were classified using gene signatures derived from bulk [[RNA-seq]] of sorted TRM-like populations (see [[Figure Supplémentaire 4|Supplementary Figure 4]] and [[Matériel et méthodes|methods]]). [[UMAP]] representation of [[TRM]] cells, colored according to their assigned subtype from Kang et al.*
